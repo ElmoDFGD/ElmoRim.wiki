@@ -1,20 +1,21 @@
 # Table of Contents
     
-- [The Hitchikers Guide To ElmoRim](#the-hitchikers-guide-to-elmorim)
-    - [Gameplay](#gameplay-guide)
-    - [MCM Customization](#mcm-customization)
-    - [Updating the modlist](#updating-the-modlist)
+- [The Hitchhikers Guide To ElmoRim](#the-hitchikers-guide-to-elmorim)
+    - [Gameplay](#gameplay)
+    - [MCM Customization](#optional-mcm-customization)
     - [What I Wish I Knew When I First Played ElmoRIM](#what-i-wish-i-knew-when-i-first-played-elmorim)
 - [Tweaking the Game Settings](#tweaking-the-game-settings)
     - [BethINI](#bethini)
     - [LOD](#LOD)
     - [ENB Settings](#enb-settings)
-- [Development]()
+- [Development](#development)
     - [Known issues](#known-issues)
     - [Roadmap](#roadmap)
 
 
 # The Hitchikers Guide To ElmoRim
+
+## Gameplay
 
 ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim should be able to jump right in and start playing after reading about the mods listed below. **Users are expected to read this section and visit each mods nexus page.**
 
@@ -26,6 +27,8 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   ![](https://user-images.githubusercontent.com/118224262/203798608-b3ff4000-b3e0-422e-8159-1afaa94cee59.jpg) 
   
   ![](https://user-images.githubusercontent.com/118224262/203798474-0566bb92-4e11-4baf-9176-074f33738566.png).
+
+  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in game for all actions except power attack which is configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
   ### Elden Equip:
  The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. Elden Equip Does just that by providing a system inspired by Elden Ring where the left and right hand can be cycled independently. The same goes for items and powers.
@@ -138,7 +141,7 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 6. Quick Light is useful - use it
 
-7. If the enemies healthbar is flashing and a thumping sounds play, they can be executed. `Default key: MB3`
+7. If the enemies healthbar is flashing and a metallic sound plays, they can be executed. `Default key: MB3`
 
 # Tweaking the Game Settings
 
@@ -146,7 +149,7 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 To get some more FPS, tweak the following values in the detail section in BethINI.
 
-- `Visuals>Grass Density`: Set to 60 (or 20 for more dense grass)
+- `Visuals>Grass Density`: Change to 60 (or 20 for more dense grass)
 - `Detail>Remove Shadows`: Enable (This is not recommended, but can help as a last resort)
 
 By default TAA is disabled as per Patrician ENBs recommendations. Antialiasing in Skyrim has always been a bit, difficult. As such, it comes down to a trade off between higher sharpness/noise and more blur/smoothness. Users are encouraged to experiment and decide which is preferred.
@@ -155,10 +158,15 @@ By default TAA is disabled as per Patrician ENBs recommendations. Antialiasing i
 
 The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option. Here, it comes down to a trade off between visual quality and dropping 10-20 FPS depending on where the player is in-game.
 
-- `Basic>Resolution`: Set to 2560x1440
+- `Basic>Resolution`: Change to 2560x1440
 
 ## LOD
 By default, ElmoRim ships with an LOD based on the *Low* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Still, users with enough headroom in terms of FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with higher quality, 3D tree models and even distant grass. ElmoRim has a grass cache already setup to this end.
+
+## Grass
+To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). This is only recommended for users with FPS to spare.
+
+To increase performance, disable No Grass In Objects and *ElmoRim - Grass Cache*.
 
 ## ENB Settings
 If you want to tweak your ENB to improve performance, consider looking at Annakin's [ENB Tips](https://github.com/The-Animonculory/Modding-Resources/blob/main/ENB%20Tips.md) guide. 
@@ -184,9 +192,9 @@ ElmoRim development going forward will almost exclusively be about fixing bugs a
 
 For all my years of modding Skyrim I have only found three mods that deliver a solid narrative and don't give me the heebe-jeebies when listening to their voice acting. 
 
-* [Legacy of the Dragonborn](link)
-* [Inigo](link)
-* [The Forgotten City](link)
+* [Legacy of the Dragonborn](https://www.nexusmods.com/skyrimspecialedition/mods/11802)
+* [Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461)
+* [The Forgotten City](https://www.nexusmods.com/skyrimspecialedition/mods/1179)
 
 So IF new content is added to ElmoRim, it will be these mods.
 
