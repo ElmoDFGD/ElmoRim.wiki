@@ -105,7 +105,7 @@ By default the list uses [Adventurer's Preset](https://www.nexusmods.com/skyrims
 #### Survival Control Panel
 Enable/disable *Sleep to level up*.   
 
-#### True Directional Movement*  
+#### True Directional Movement  
 Customize *Target Lock* keybind here (Default `MB4`).
 
 #### Valhalla Combat
@@ -119,7 +119,7 @@ The core of the combat balance in the list.
 ## What I Wish I Knew When I First Played ElmoRim
 ***GET OP EARLY ESSENTIAL BEGINNERS TIPS ONE SHOT GUIDE***
 
-In all seriousness, ElmoRim plays pretty close to vanilla and the [Gameplay Guide](#gameplay-guide) accounts for any notable differences. However it always helps to have a plan when starting a new playthrough.
+In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts for any notable differences. However it always helps to have a plan when starting a new playthrough.
 
  1. Craft a Camping Kit ASAP
 * 2 x Wolf Pelt
