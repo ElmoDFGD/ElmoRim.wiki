@@ -1,5 +1,3 @@
-# Welcome to the ElmoRim wiki!
-
 # Table of Contents
     - ElmoRim Guide
     - [Gameplay](#gameplay-guide)
