@@ -10,8 +10,8 @@
     - [LOD](#LOD)
     - [ENB Settings](#enb-settings)
 - [Development]()
-    - [Known issues]
-    - [Roadmap]
+    - [Known issues](#known-issues)
+    - [Roadmap](#roadmap)
 
 
 # The Hitchikers Guide To ElmoRim
@@ -177,6 +177,28 @@ To open the editor, press *F11* in-game.
 
 # Development
 ## Known Issues
-Ipsum
+Everything is tracked using the GitHub [Issue Tracker](https://github.com/ElmoDFGD/ElmoRim/issues). Check this page before reporting any suspected bugs. If the issue in question isn't listed, feel free to register a new one.
+
 ## Roadmap
-Ipsum
+ElmoRim development going forward will almost exclusively be about fixing bugs and improving what is already there. The attentative reader will probably have noticed my aversion to new content. The reason for this is simple: Creating an engaging storyline and backing it up with solid voice acting is HARD. These things are professions for a reason.
+
+For all my years of modding Skyrim I have only found three mods that deliver a solid narrative and don't give me the heebe-jeebies when listening to their voice acting. 
+
+* [Legacy of the Dragonborn](link)
+* [Inigo](link)
+* [The Forgotten City](link)
+
+So IF new content is added to ElmoRim, it will be these mods.
+
+Anyway, here are the current plans for ElmoRim:
+
+### Now
+* Bug fixes
+* Difficulty balancing
+
+### Later
+* Tweak animations
+* Visuals and performance
+
+### Someday, maybe
+* Add non-heebe-jeebie-content
