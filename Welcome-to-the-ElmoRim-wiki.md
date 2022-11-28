@@ -111,7 +111,7 @@ The core of the combat balance in the list.
   * Stamina: The settings here have been configured for what has been determined to be the most balanced gameplay. Feel free to tweak them. 
   * Timed Block: Enable or disable the *Tackle* mechanic (Default: `Disabled`).
   
-  * Compatibility: Choose whether or not to use animations from [Poise](https://www.nexusmods.com/skyrimspecialedition/mods/72653).
+  * Compatibility: Choose whether or not to use animations from Poise.
       - *Special Meter Control* should say `Not Obtained`. The special meter is reserved for displaying poise values.
 
 ## What I Wish I Knew When I First Played ElmoRim
