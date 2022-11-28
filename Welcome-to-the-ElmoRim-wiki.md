@@ -161,7 +161,7 @@ By default, ElmoRim ships with an LOD based on the *Low* settings profile in Dyn
 ## Grass
 To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). This is only recommended for users with FPS to spare.
 
-To increase performance, disable No Grass In Objects and *ElmoRim - Grass Cache*.
+To increase performance, disable *No Grass In Objects* and *ElmoRim - Grass Cache*.
 
 ## ENB Settings
 If you want to tweak your ENB to improve performance, consider looking at Annakin's [ENB Tips](https://github.com/The-Animonculory/Modding-Resources/blob/main/ENB%20Tips.md) guide. 
