@@ -86,9 +86,6 @@ ElmoRim limits the player to 150 points of carry capacity. The only way to incre
 
 ### Simplest Horses:
 The best mod for horse management in Skyrim. [Simplest Horses](https://www.nexusmods.com/skyrimspecialedition/mods/54225) gives the player the ability to have the horse follow,wait and stash items with a single button. If the crosshair is aimed at the horse, pressing the button opens the horses inventory. Otherwise it triggers the horse whistle, telling the horse to wait/follow.
-## Optional MCM Customization
-
-
 
 ## What I Wish I Knew When I First Played ElmoRim
 ***GET OP EARLY ESSENTIAL BEGINNERS TIPS ONE SHOT GUIDE***
