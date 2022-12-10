@@ -36,10 +36,10 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
  * Add items/spells to cycles by holding the *Equip Cycle Editor Key*  `Default key: G` until the widget turns white. Then simply open up the inventory/spells menu and equip the desired item/spell.
  * Remove items/spells from cycles by holding the Equip Cycle Editor Key  **while the item/spell is equipped** and then press the corresponding cycle key.
  * There are four separate cycles: 
-  1. Left hand `Default key: 1`, 
-  2. Powers `Default key: 2`, 
+  1. Left hand `Default key: 1`
+  2. Powers `Default key: 2`
   3. Right hand `Default key: 3` 
-  4. items `Default key: 4`.
+  4. items `Default key: 4`
  * Equip current item in cycle 4 by pressing the *Use Item Key* `Default key: G`. By default this is the same key as the equip cycle editor, the different functions are triggered by pressing vs holding the key.        
 
 
