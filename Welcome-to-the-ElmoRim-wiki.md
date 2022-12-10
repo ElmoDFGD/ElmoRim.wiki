@@ -28,7 +28,7 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   
   ![](https://user-images.githubusercontent.com/118224262/203798474-0566bb92-4e11-4baf-9176-074f33738566.png)
 
-  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in game for all actions except power attack which is configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
+  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions except power attack which is configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
   ### Elden Equip:
  The combat in ElmoRim is more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. Elden Equip Does just that by providing a system inspired by Elden Ring where the left and right hand can be cycled independently. The same goes for items and powers.
