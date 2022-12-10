@@ -40,7 +40,9 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   2. Powers `Default key: 2`
   3. Right hand `Default key: 3` 
   4. items `Default key: 4`
- * Equip current item in cycle 4 by pressing the *Use Item Key* `Default key: G`. By default this is the same key as the equip cycle editor, the different functions are triggered by pressing vs holding the key.        
+ * Equip current item in cycle 4 by pressing the *Use Item Key* `Default key: G`. By default, this is the same key as the equip cycle editor, the different functions are triggered by pressing vs holding the key.
+ * While wielding a spell, hold the corresponding cycle key to equip it in both hands.
+ * While wielding a two-handed weapon, hold the right hand cycle key to switch to the last non-two-handed weapon/spell. This is useful for quickly swapping between two-handed weapons and dual casting.         
 
 
  >Read the modpage carefully and experiment in game. It takes a while to get used to this way of equipping, but it offers a smoothness and flexibility far superior to vanilla. 
