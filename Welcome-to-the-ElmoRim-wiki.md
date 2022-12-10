@@ -31,7 +31,17 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions except power attack which is configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
   ### Elden Equip:
- The combat in ElmoRim is more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. Elden Equip Does just that by providing a system inspired by Elden Ring where the left and right hand can be cycled independently. The same goes for items and powers.
+ The combat in ElmoRim is more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Elden Equip](https://www.nexusmods.com/skyrimspecialedition/mods/74220?tab=description) Does just that by providing a system inspired by Elden Ring where the left and right hand can be cycled independently. The same goes for items and powers.
+
+ * Add items/spells to cycles by holding the *Equip Cycle Editor Key*  `Default key: G` until the widget turns white. Then simply open up the inventory/spells menu and equip the desired item/spell.
+ * Remove items/spells from cycles by holding the Equip Cycle Editor Key  **while the item/spell is equipped** and then press the corresponding cycle key.
+ * There are four separate cycles: 
+  1. Left hand `Default key: 1`, 
+  2. Powers `Default key: 2`, 
+  3. Right hand `Default key: 3` 
+  4. items `Default key: 4`.
+ * Equip current item in cycle 4 by pressing the *Use Item Key* `Default key: G`. By default this is the same key as the equip cycle editor, the different functions are triggered by pressing vs holding the key.        
+
 
  >Read the modpage carefully and experiment in game. It takes a while to get used to this way of equipping, but it offers a smoothness and flexibility far superior to vanilla. 
 
