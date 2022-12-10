@@ -174,5 +174,5 @@ Anyway, here are the current plans for ElmoRim:
 * Visuals and performance
 
 ### Someday, maybe
-* Add non-heebe-jeebie-content
+* Add non-heebie-jeebie-content
 * Animated Armory
