@@ -24,31 +24,18 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 
   - ElmoRim features mods that support playing with a controller. However, no pre-configured control scheme is provided and users are encouraged to create their own setup.
   
-  ![](https://user-images.githubusercontent.com/118224262/204317208-252721a2-34f6-4780-94c2-04cc4311bd9f.jpg) 
+ ![Untitled](https://user-images.githubusercontent.com/118224262/207449829-c9dcad1b-60ad-44c9-a7c7-3f3a63491564.png)
   
-  ![](https://user-images.githubusercontent.com/118224262/203798474-0566bb92-4e11-4baf-9176-074f33738566.png)
+![Untitled 2png](https://user-images.githubusercontent.com/118224262/207450522-ea56098c-f856-408a-8466-4492115b6091.png)
 
   >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions except power attack which is configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
-  ### Elden Equip:
- The combat in ElmoRim is more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Elden Equip](https://www.nexusmods.com/skyrimspecialedition/mods/74220?tab=description) Does just that by providing a system inspired by Elden Ring where the left and right hand can be cycled independently. The same goes for items and powers.
+  ### Serio's Cycle Hotkeys
+  Combat in ElmoRim is more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Serio's Cycle Hotkeys](https://www.nexusmods.com/skyrimspecialedition/mods/27184) adds an easy-to-use equipment cycle system.
 
- * Add items/spells to cycles by holding the *Equip Cycle Editor Key*  `Default key: G` until the widget turns white. Then simply open up the inventory/spells menu and equip the desired item/spell.
- * Remove items/spells from cycles by holding the Equip Cycle Editor Key  **while the item/spell is equipped** and then press the corresponding cycle key.
- * There are four separate cycles: 
-  1. Left hand `Default key: 1`
-  2. Powers `Default key: 2`
-  3. Right hand `Default key: 3` 
-  4. items `Default key: 4`
- * Equip current item in cycle 4 by pressing the *Use Item Key* `Default key: G`. By default, this is the same key as the equip cycle editor, the different functions are triggered by pressing vs holding the key.
- * While wielding a spell, hold the corresponding cycle key to equip it in both hands.
- * While wielding a two-handed weapon, hold the right hand cycle key to switch to the last non-two-handed weapon/spell. This is useful for quickly swapping between two-handed weapons and dual casting.         
+ >Read the modpage carefully and experiment in game. It takes a while to get used to this way of equipping, but it offers a flexibility far superior to vanilla. 
 
-
- >Read the modpage carefully and experiment in game. It takes a while to get used to this way of equipping, but it offers a smoothness and flexibility far superior to vanilla. 
-
-  ### ElmoRim Combat:
-Offering an updated and immersive take on vanilla content is what ElmoRim is all about. The key to making it a truly enjoyable experience is pairing all that Skyrim has to offer with the fast paced, responsive and impactful combat of modern action games.  
+  ### ElmoRim Combat:  
 ElmoRim comes with all the bells and whistles in this department. 
 * [Attack - MCO|DXP](https://www.skyrim-guild.com/mods/attack) creates a smooth flow by adding movement to all attack animations. 
 >One feature of Attack - MCO|DXP is that all non-power attacks are now performed via LMB. RMB is for blocking and casting spells equipped in the left hand.
@@ -57,9 +44,10 @@ ElmoRim comes with all the bells and whistles in this department.
 * [One Click Power Attack](https://www.nexusmods.com/skyrimspecialedition/mods/60878) introduces a separate key for performing power attacks, giving the player control over what happens and when. Default key: `MB4`
 * [SCAR - Skyrim Combos AI Revolution](https://www.nexusmods.com/skyrimspecialedition/mods/72014) makes enemies use attacks in the same way that MCO does for the player.
 * [TK Dodge RE](https://www.nexusmods.com/skyrimspecialedition/mods/56956) adds dodging. Default key: `Spacebar`
+* [Valravn - Integrated Combat of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/53869) Adds attacks of opportunity (such as attacking a staggered opponent) and brings a number of balance improvements.
 
 ### ElmoRim Lite Needs:
-Elmorim comes with a unique setup for survival elements, seamlessly integrated into the general gameplay. 
+One goal of ElmoRim is to increase immersion without adding complexity. To this end, ElmoRim comes with a unique setup for survival elements, seamlessly integrated into the general gameplay. 
 
 #### Sleep
 The mod [Incremental Injuries](https://www.nexusmods.com/skyrimspecialedition/mods/55114) introduces the need to sleep organically by reducing max Magicka/Health/Stamina as they are spent. They are restored by sleeping 6+ hours in-game. 
@@ -115,6 +103,8 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 8. Vampires assaulting the Dawnguard base should bring a bow
 
+9. Enemies with a gray stamina bar can easily be staggered while they are blocking
+
 # Tweaking the Game Settings
 
 ## BethINI
@@ -123,15 +113,18 @@ To get some more FPS or better visuals, tweak the following values in the detail
 
 - `Visuals>Grass Density`: Change to 60 for more FPS or 20 for more dense grass
 
-The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option. Here, it comes down to a trade off between visual quality and dropping 10-20 FPS depending on where the player is in-game.
-
+The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option.
 - `Basic>Resolution`: Change to 2560x1440
 
 ## LOD
 By default, ElmoRim ships with an LOD based on the *Medium* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Still, users with enough headroom in terms of FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with higher quality, 3D tree models and even distant grass.
 
 ## Grass
-To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). This is only recommended for users with FPS to spare.
+* To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). This is only recommended for users with FPS to spare.
+* To improve performance, make these changes to *Grasscontrol.config.txt* in the mod *No Grass In Objects*:
+- `UseGrassCache`: Set to false
+- `ExtendGrassDistance`: Set to false
+- `OnlyLoadFromCache`: Set to false
 
 ## ENB Settings
 If you want to tweak your ENB to improve performance, consider looking at Annakin's [ENB Tips](https://github.com/The-Animonculory/Modding-Resources/blob/main/ENB%20Tips.md) guide. 
