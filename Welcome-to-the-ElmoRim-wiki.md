@@ -120,7 +120,7 @@ The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@6
 By default, ElmoRim ships with an LOD based on the *Medium* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Still, users with enough headroom in terms of FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with higher quality, 3D tree models and even distant grass.
 
 ## Grass
- To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). This is only recommended for users with FPS to spare.
+ To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. This is only recommended for users with FPS to spare.
 
  To improve performance, make these changes to *Grasscontrol.config.txt* in the mod *No Grass In Objects*:
 - `UseGrassCache`: Set to false
