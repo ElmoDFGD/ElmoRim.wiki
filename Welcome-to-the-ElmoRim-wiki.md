@@ -120,8 +120,9 @@ The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@6
 By default, ElmoRim ships with an LOD based on the *Medium* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Still, users with enough headroom in terms of FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with higher quality, 3D tree models and even distant grass.
 
 ## Grass
-* To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). This is only recommended for users with FPS to spare.
-* To improve performance, make these changes to *Grasscontrol.config.txt* in the mod *No Grass In Objects*:
+ To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). This is only recommended for users with FPS to spare.
+
+ To improve performance, make these changes to *Grasscontrol.config.txt* in the mod *No Grass In Objects*:
 - `UseGrassCache`: Set to false
 - `ExtendGrassDistance`: Set to false
 - `OnlyLoadFromCache`: Set to false
@@ -137,7 +138,7 @@ To quote her, here is a short answer to improve performance with an ENB turned o
 >OR  
 >   - Uncheck `EnableBigRange` under each of these two settings.
 
-To open the editor, press *F11* in-game.
+To open the ENB editor, press *F11* in-game.
 
 
 # Development
@@ -147,7 +148,7 @@ Everything is tracked using the GitHub [Issue Tracker](https://github.com/ElmoDF
 ## Roadmap
 ElmoRim development going forward will almost exclusively be about fixing bugs and improving what is already there. The attentative reader will probably have noticed my aversion to new content. The reason for this is simple: Creating an engaging storyline and backing it up with solid voice acting is HARD. These things are professions for a reason.
 
-For all my years of modding Skyrim I have only found three mods that deliver a solid narrative and don't give me the heebe-jeebies when listening to their voice acting. 
+For all my years of modding Skyrim I have only found three mods that deliver a solid narrative and don't give me the heebie-jeebies when listening to their voice acting. 
 
 * [Legacy of the Dragonborn](https://www.nexusmods.com/skyrimspecialedition/mods/11802)
 * [Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461)
