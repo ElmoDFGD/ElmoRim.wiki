@@ -126,6 +126,7 @@ By default, ElmoRim ships with an LOD based on the *Medium* settings profile in 
 - `UseGrassCache`: Set to false
 - `ExtendGrassDistance`: Set to false
 - `OnlyLoadFromCache`: Set to false
+- `DynDOLODGrassMode`: Set to 0
 
 ## ENB Settings
 If you want to tweak your ENB to improve performance, consider looking at Annakin's [ENB Tips](https://github.com/The-Animonculory/Modding-Resources/blob/main/ENB%20Tips.md) guide. 
