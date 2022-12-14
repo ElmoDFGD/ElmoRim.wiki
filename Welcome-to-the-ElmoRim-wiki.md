@@ -77,6 +77,15 @@ ElmoRim limits the player to 150 points of carry capacity. The only way to incre
 ### Simplest Horses:
 The best mod for horse management in Skyrim. [Simplest Horses](https://www.nexusmods.com/skyrimspecialedition/mods/54225) gives the player the ability to have the horse follow,wait and stash items with a single button. If the crosshair is aimed at the horse, pressing the button opens the horses inventory. Otherwise it triggers the horse whistle, telling the horse to wait/follow.
 
+### Quest mods
+ElmoRim does bring any massive new quest mods to Skyrim. Instead the list improves vanilla quests by enhancing consistency, timing and player choices.
+
+- [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) improves the pacing of the game by delaying quest progression until certain conditions are met. The conditions can be tweaked in the MCM.
+
+- [College For Non-Mages](https://www.nexusmods.com/skyrim/mods/40430) tweaks the classroom scene, giving the players the option of progressing the questline without being forced to learn a ward spell.
+> Be careful not to skip any dialogue as it could break the scene.
+
+
 ## What I Wish I Knew When I First Played ElmoRim
 ***GET OP EARLY ESSENTIAL BEGINNERS TIPS ONE SHOT GUIDE***
 
