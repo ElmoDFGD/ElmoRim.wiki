@@ -175,6 +175,7 @@ Anyway, here are the current plans for ElmoRim:
 ### Later
 * Tweak animations
 * Visuals and performance
+* Add DOF with Reshade
 
 ### Someday, maybe
 * Add non-heebie-jeebie-content
