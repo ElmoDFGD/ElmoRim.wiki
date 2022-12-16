@@ -13,7 +13,7 @@
     - [Roadmap](#roadmap)
 
 
-# The Hitchikers Guide To ElmoRim
+# The Hitchhikers Guide To ElmoRim
 
 ## Gameplay
 
