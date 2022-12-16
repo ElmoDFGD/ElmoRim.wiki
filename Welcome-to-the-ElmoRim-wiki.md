@@ -115,6 +115,8 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 9. Enemies with a gray stamina bar can easily be staggered while they are blocking
 
+10. Don't try and tackle vampire lairs at level 1. Check the [Arena](https://www.nexusmods.com/skyrimspecialedition/mods/33487) modpage to get a sense of approriate levels for different dungeons/quests.
+
 # Tweaking the Game Settings
 
 ## BethINI
