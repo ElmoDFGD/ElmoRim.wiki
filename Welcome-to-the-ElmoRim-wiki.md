@@ -121,7 +121,7 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 ## BethINI
 
-To get some more FPS or better visuals, tweak the following values in the detail section in BethINI.
+To get some more FPS or better visuals, tweak the following values in BethINI.
 
 - `Visuals>Grass Density`: Change to 60 for more FPS or 20 for more dense grass
 
