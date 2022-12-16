@@ -101,9 +101,9 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun
 
-3. Bring a Woodcutter's Axe
+3. Bring a Woodcutter's Axe & gear suitable for cold weather
 
-4. Bring gear suitable for cold weather
+4. Buy a horse - they are good for traversing the landscape and can carry a good bit of loot
 
 5. Don't loot everything in sight - carry weight is limited
 
