@@ -109,7 +109,7 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 6. Quick Light is useful - use it
 
-7. If the enemys healthbar is flashing and a metallic sound plays, they can be executed. `Default key: MB3`
+7. If the enemy's healthbar is flashing and a metallic sound plays, they can be executed. `Default key: MB3`
 
 8. Vampires assaulting the Dawnguard base should bring a bow
 
