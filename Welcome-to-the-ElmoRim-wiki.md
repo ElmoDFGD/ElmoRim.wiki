@@ -119,6 +119,8 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 11. Skyrim is a troubled place - [Sidequests Of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/54245?tab=description) let's the player ask anyone if they need help
 
+12. [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329) all puzzle doors. Just activate the keyhole while carrying its matching claw.
+
 # Tweaking the Game Settings
 
 ## BethINI
