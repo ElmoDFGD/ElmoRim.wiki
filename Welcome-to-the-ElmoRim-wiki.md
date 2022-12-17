@@ -185,3 +185,4 @@ Anyway, here are the current plans for ElmoRim:
 ### Someday, maybe
 * Add non-heebie-jeebie-content
 * Animated Armory
+* Missives/The notice board
