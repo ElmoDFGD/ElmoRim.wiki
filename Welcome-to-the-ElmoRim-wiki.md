@@ -28,7 +28,12 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   
 ![Untitled 2png](https://user-images.githubusercontent.com/118224262/207450522-ea56098c-f856-408a-8466-4492115b6091.png)
 
-  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions except power attack which is configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
+  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions >except power attack:
+  >
+  >* Execute button is defined in the Valhalla Combat MCM
+  >* Target lock is defined in the True Directional Movement MCM
+  >
+  >Power attacks are configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the >appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
   ### Serio's Cycle Hotkeys
   Combat in ElmoRim is more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Serio's Cycle Hotkeys](https://www.nexusmods.com/skyrimspecialedition/mods/27184) adds an easy-to-use equipment cycle system.
