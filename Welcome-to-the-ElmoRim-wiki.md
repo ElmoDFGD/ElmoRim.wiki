@@ -28,7 +28,7 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   
 ![Untitled 2png](https://user-images.githubusercontent.com/118224262/207450522-ea56098c-f856-408a-8466-4492115b6091.png)
 
-  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions >except power attack:
+  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions except power attacks:
   >
   >* Execute button is defined in the Valhalla Combat MCM
   >* Target lock is defined in the True Directional Movement MCM
