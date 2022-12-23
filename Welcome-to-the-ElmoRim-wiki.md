@@ -121,7 +121,7 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 10. Don't try and tackle vampire lairs at level one. Check the [Arena](https://www.nexusmods.com/skyrimspecialedition/mods/33487) modpage to get a sense of approriate levels for different dungeons/quests.
 
-11. Skyrim is a troubled place - [Sidequests Of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/54245?tab=description) let's the player ask anyone if they need help
+11. Skyrim is a troubled place - [Sidequests Of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/54245?tab=description) let's the player ask anyone if they need help.
 
 12. [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329) all puzzle doors. Just activate the keyhole while carrying its matching claw.
 
