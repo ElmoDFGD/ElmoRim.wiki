@@ -96,28 +96,28 @@ ElmoRim does bring any massive new quest mods to Skyrim. Instead the list improv
 
 In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts for any notable differences. However it always helps to have a plan when starting a new playthrough.
 
- 1. Craft a Camping Kit ASAP
+ 1. Craft a Camping Kit ASAP.
 * 2 x Wolf Pelt
 * 1 x Iron Ingot
 * 6 x Leather
 * 6 x Leather Strips
 * Craft at any forge
 
-2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun
+2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun.
 
-3. Bring a Woodcutter's Axe & gear suitable for cold weather
+3. Bring a Woodcutter's Axe & gear suitable for cold weather.
 
-4. Buy a horse - they are good for traversing the landscape and can carry a good bit of loot
+4. Buy a horse - they are good for traversing the landscape and can carry a good bit of loot.
 
-5. Don't loot everything in sight - carry weight is limited
+5. Don't loot everything in sight - carry weight is limited.
 
-6. Quick Light is useful - use it
+6. Quick Light is useful - use it.
 
 7. If the enemy's healthbar is flashing and a metallic sound plays, they can be executed. `Default key: MB3`
 
-8. Vampires assaulting the Dawnguard base should bring a bow
+8. Vampires assaulting the Dawnguard base should bring a bow.
 
-9. Enemies with a gray stamina bar can easily be staggered while they are blocking
+9. Enemies with a gray stamina bar can easily be staggered while they are blocking.
 
 10. Don't try and tackle vampire lairs at level one. Check the [Arena](https://www.nexusmods.com/skyrimspecialedition/mods/33487) modpage to get a sense of approriate levels for different dungeons/quests.
 
