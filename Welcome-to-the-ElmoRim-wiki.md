@@ -88,9 +88,8 @@ ElmoRim does bring any massive new quest mods to Skyrim. Instead the list improv
 
 - [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) improves the pacing of the game by delaying quest progression until certain conditions are met. The conditions can be tweaked in the MCM.
 
-- [College For Non-Mages](https://www.nexusmods.com/skyrim/mods/40430) tweaks the classroom scene, giving the players the option of progressing the questline without being forced to learn a ward spell.
+- [College For Non-Mages](https://www.nexusmods.com/skyrim/mods/40430) tweaks the classroom scene in the quest [First Lessons](https://elderscrolls.fandom.com/wiki/First_Lessons), giving the players the option of progressing the questline without being forced to learn a ward spell.
 > Be careful not to skip any dialogue as it could break the scene.
-
 
 ## What I Wish I Knew When I First Played ElmoRim
 ***GET OP EARLY ESSENTIAL BEGINNERS TIPS ONE SHOT GUIDE***
