@@ -13,41 +13,47 @@
     - [Roadmap](#roadmap)
 
 
-# The Hitchikers Guide To ElmoRim
+# The Hitchhikers Guide To ElmoRim
 
 ## Gameplay
 
-ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim should be able to jump right in and start playing after reading about the mods listed below. **Users are expected to read this section and visit each mods nexus page.**
+ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim should be able to jump right in and start playing after reading about the mods listed below. 
 
  ### ElmoRim Control scheme:
   - The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
 
   - ElmoRim features mods that support playing with a controller. However, no pre-configured control scheme is provided and users are encouraged to create their own setup.
   
-  ![](https://user-images.githubusercontent.com/118224262/204317208-252721a2-34f6-4780-94c2-04cc4311bd9f.jpg) 
+ ![Untitled](https://user-images.githubusercontent.com/118224262/207449829-c9dcad1b-60ad-44c9-a7c7-3f3a63491564.png)
   
-  ![](https://user-images.githubusercontent.com/118224262/203798474-0566bb92-4e11-4baf-9176-074f33738566.png)
+![Untitled 2png](https://user-images.githubusercontent.com/118224262/207450522-ea56098c-f856-408a-8466-4492115b6091.png)
 
-  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in game for all actions except power attack which is configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
+  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions except power attacks:
+  >
+  >* Execute button is defined in the Valhalla Combat MCM
+  >* Target lock is defined in the True Directional Movement MCM
+  >
+  >Power attacks are configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
-  ### Elden Equip:
- The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. Elden Equip Does just that by providing a system inspired by Elden Ring where the left and right hand can be cycled independently. The same goes for items and powers.
+  ### Serio's Cycle Hotkeys
+  Combat in ElmoRim is more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Serio's Cycle Hotkeys](https://www.nexusmods.com/skyrimspecialedition/mods/27184) adds an easy-to-use equipment cycle system.
 
- >Read the modpage carefully and experiment in game. It takes a while to get used to this way of equipping, but it offers a smoothness and flexibility far superior to vanilla. 
+ >Read the modpage carefully and experiment in game. It takes a while to get used to this way of equipping, but it offers a flexibility far superior to vanilla. 
 
-  ### ElmoRim Combat:
-Offering an updated and immersive take on vanilla content is what ElmoRim is all about. The key to making it a truly enjoyable experience is pairing all that Skyrim has to offer with the fast paced, responsive and impactful combat of modern action games.  
+  ### ElmoRim Combat:  
 ElmoRim comes with all the bells and whistles in this department. 
 * [Attack - MCO|DXP](https://www.skyrim-guild.com/mods/attack) creates a smooth flow by adding movement to all attack animations. 
+>One feature of Attack - MCO|DXP is that all non-power attacks are now performed via LMB. RMB is for blocking and casting spells equipped in the left hand.
 * [Precision](https://www.nexusmods.com/skyrimspecialedition/mods/72347) provides a sense of impact by fixing hitboxes, adding weapon trails and implementing hitstop animations.
-* [Valhalla Combat](https://www.nexusmods.com/skyrimspecialedition/mods/64741) overhauls Stamina management to encourage a high paced playstyle. It also features an unparallelled timed block function and and a Stun/Execute system.  
+* [Valhalla Combat](https://www.nexusmods.com/skyrimspecialedition/mods/64741) overhauls Stamina management to encourage a high paced playstyle. It also features an unparallelled timed block function and and a stun/execute system.  
 * [One Click Power Attack](https://www.nexusmods.com/skyrimspecialedition/mods/60878) introduces a separate key for performing power attacks, giving the player control over what happens and when. Default key: `MB4`
 * [SCAR - Skyrim Combos AI Revolution](https://www.nexusmods.com/skyrimspecialedition/mods/72014) makes enemies use attacks in the same way that MCO does for the player.
 * [TK Dodge RE](https://www.nexusmods.com/skyrimspecialedition/mods/56956) adds dodging. Default key: `Spacebar`
-* [Poise - Stagger Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/72653) and [Poisebreaker](https://www.nexusmods.com/skyrimspecialedition/mods/74032) make combat more tactical by causing actors to stagger when hit. This creates many interesting scenarios where the player can seize the advantage and go HAM on a staggered opponent, but risk getting staggered and overwhelmed by nearby enemies.
+* [Valravn - Integrated Combat of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/53869) Adds attacks of opportunity (such as attacking a staggered opponent) and brings a number of balance improvements.
+* [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579) Adss the ability to perform a counter attack after blocking a hit akin to Elden Rings guard counter. Simply press the power attack button after a successful block.
 
 ### ElmoRim Lite Needs:
-Elmorim comes with a unique setup for survival elements, seamlessly integrated into the general gameplay. 
+One goal of ElmoRim is to increase immersion without adding complexity. To this end, ElmoRim comes with a unique setup for survival elements, seamlessly integrated into the general gameplay. 
 
 #### Sleep
 The mod [Incremental Injuries](https://www.nexusmods.com/skyrimspecialedition/mods/55114) introduces the need to sleep organically by reducing max Magicka/Health/Stamina as they are spent. They are restored by sleeping 6+ hours in-game. 
@@ -76,42 +82,15 @@ ElmoRim limits the player to 150 points of carry capacity. The only way to incre
 
 ### Simplest Horses:
 The best mod for horse management in Skyrim. [Simplest Horses](https://www.nexusmods.com/skyrimspecialedition/mods/54225) gives the player the ability to have the horse follow,wait and stash items with a single button. If the crosshair is aimed at the horse, pressing the button opens the horses inventory. Otherwise it triggers the horse whistle, telling the horse to wait/follow.
-## Optional MCM Customization
 
-#### Skyrim Unbound  
-Dragons are set to appear after 7 to 21 days by default. They will appear at word walls before appearing in the wild. They can be configured to spawn faster/slower/instantly or spawn based on level instead.
- 
-#### Better Third Person Selection
-Enable/disable the filters that prevent the player from accidentally stealing items when trying to interact with the world.
- 
-#### Favourite Howls Menu  
-Customize which powers will be in the favorites menu (for werewolves).
- 
-#### Improved Alternate Conversation Camera
-Tweak the dialogue camera. Notable settings include *Switch Target* (for Witcher-Style Dialogue Camera), *Force Third/First Person* and *Camera Offsets*.
- 
-#### Optimal Potion Hotkey
-Customize *Health potion hotkey* (Default: `H`). Add a hotkey for stamina/magicka potions.
+### Quest mods
+ElmoRim does bring any massive new quest mods to Skyrim. Instead the list improves vanilla quests by enhancing consistency, timing and player choices.
 
-#### Simplest Horses
-Customize *Horse Control hotkey*(Default: `V`).
-  
-#### SmoothCam
-By default the list uses [Adventurer's Preset](https://www.nexusmods.com/skyrimspecialedition/mods/59997). Feel free to download and install other presets.
+- [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) improves the pacing of the game by delaying quest progression until certain conditions are met. The conditions can be tweaked in the MCM.
 
-#### Survival Control Panel
-Enable/disable *Sleep to level up*.   
+- [College For Non-Mages](https://www.nexusmods.com/skyrim/mods/40430) tweaks the classroom scene, giving the players the option of progressing the questline without being forced to learn a ward spell.
+> Be careful not to skip any dialogue as it could break the scene.
 
-#### True Directional Movement  
-Customize *Target Lock* keybind here (Default `MB4`).
-
-#### Valhalla Combat
-The core of the combat balance in the list. 
-  * Stamina: The settings here have been configured for what has been determined to be the most balanced gameplay. Feel free to tweak them. 
-  * Timed Block: Enable or disable the *Tackle* mechanic (Default: `Disabled`).
-  
-  * Compatibility: Choose whether or not to use animations from [Poise](https://www.nexusmods.com/skyrimspecialedition/mods/72653).
-      - *Special Meter Control* should say `Not Obtained`. The special meter is reserved for displaying poise values.
 
 ## What I Wish I Knew When I First Played ElmoRim
 ***GET OP EARLY ESSENTIAL BEGINNERS TIPS ONE SHOT GUIDE***
@@ -127,40 +106,48 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun
 
-3. Bring a Woodcutter's Axe
+3. Bring a Woodcutter's Axe & gear suitable for cold weather
 
-4. Bring gear suitable for cold weather
+4. Buy a horse - they are good for traversing the landscape and can carry a good bit of loot
 
 5. Don't loot everything in sight - carry weight is limited
 
 6. Quick Light is useful - use it
 
-7. If the enemies healthbar is flashing and a metallic sound plays, they can be executed. `Default key: MB3`
+7. If the enemy's healthbar is flashing and a metallic sound plays, they can be executed. `Default key: MB3`
+
+8. Vampires assaulting the Dawnguard base should bring a bow
+
+9. Enemies with a gray stamina bar can easily be staggered while they are blocking
+
+10. Don't try and tackle vampire lairs at level one. Check the [Arena](https://www.nexusmods.com/skyrimspecialedition/mods/33487) modpage to get a sense of approriate levels for different dungeons/quests.
+
+11. Skyrim is a troubled place - [Sidequests Of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/54245?tab=description) let's the player ask anyone if they need help
+
+12. [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329) all puzzle doors. Just activate the keyhole while carrying its matching claw.
 
 # Tweaking the Game Settings
 
 ## BethINI
 
-To get some more FPS, tweak the following values in the detail section in BethINI.
+To get some more FPS or better visuals, tweak the following values in BethINI.
 
-- `Visuals>Grass Density`: Change to 60 (or 20 for more dense grass)
-- `Detail>Remove Shadows`: Enable (This is not recommended, but can help as a last resort)
+- `Visuals>Grass Density`: Change to 60 for more FPS or 20 for more dense grass
 
-By default TAA is disabled as per Patrician ENBs recommendations. Antialiasing in Skyrim has always been a bit, difficult. As such, it comes down to a trade off between higher sharpness/noise and more blur/smoothness. Users are encouraged to experiment and decide which is preferred.
-
-- `Basic>Antialiasing`: Enable TAA
-
-The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option. Here, it comes down to a trade off between visual quality and dropping 10-20 FPS depending on where the player is in-game.
-
+The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option.
 - `Basic>Resolution`: Change to 2560x1440
 
 ## LOD
-By default, ElmoRim ships with an LOD based on the *Low* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Still, users with enough headroom in terms of FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with higher quality, 3D tree models and even distant grass. ElmoRim has a grass cache already setup to this end.
+By default, ElmoRim ships with an LOD based on the *Medium* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Still, users with enough headroom in terms of FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with higher quality, 3D tree models and even distant grass.
 
 ## Grass
-To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). This is only recommended for users with FPS to spare.
+ To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. This is only recommended for users with FPS to spare.
 
-To increase performance, disable No Grass In Objects and *ElmoRim - Grass Cache*.
+ To improve performance, make these changes to *Grasscontrol.config.txt* in the mod *No Grass In Objects*:
+- `UseGrassCache`: Set to false
+- `ExtendGrassDistance`: Set to false
+- `OnlyLoadFromCache`: Set to false
+- `DynDOLODGrassMode`: Set to 0
 
 ## ENB Settings
 If you want to tweak your ENB to improve performance, consider looking at Annakin's [ENB Tips](https://github.com/The-Animonculory/Modding-Resources/blob/main/ENB%20Tips.md) guide. 
@@ -168,13 +155,12 @@ If you want to tweak your ENB to improve performance, consider looking at Annaki
 To quote her, here is a short answer to improve performance with an ENB turned on.
 > - Uncheck `EnableLens`.
 > - Uncheck `EnableBloom`.
-> - Uncheck `EnableDepthofField`.
 > - Uncheck `EnableTessellation` in `WATER`.
 > - Uncheck `ComplexFireLights` and `ComplexFireLights`   
 >OR  
 >   - Uncheck `EnableBigRange` under each of these two settings.
 
-To open the editor, press *F11* in-game.
+To open the ENB editor, press *F11* in-game.
 
 
 # Development
@@ -184,7 +170,7 @@ Everything is tracked using the GitHub [Issue Tracker](https://github.com/ElmoDF
 ## Roadmap
 ElmoRim development going forward will almost exclusively be about fixing bugs and improving what is already there. The attentative reader will probably have noticed my aversion to new content. The reason for this is simple: Creating an engaging storyline and backing it up with solid voice acting is HARD. These things are professions for a reason.
 
-For all my years of modding Skyrim I have only found three mods that deliver a solid narrative and don't give me the heebe-jeebies when listening to their voice acting. 
+For all my years of modding Skyrim I have only found three mods that deliver a solid narrative and don't give me the heebie-jeebies when listening to their voice acting. 
 
 * [Legacy of the Dragonborn](https://www.nexusmods.com/skyrimspecialedition/mods/11802)
 * [Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461)
@@ -201,6 +187,10 @@ Anyway, here are the current plans for ElmoRim:
 ### Later
 * Tweak animations
 * Visuals and performance
+* Add DOF with Reshade
 
 ### Someday, maybe
-* Add non-heebe-jeebie-content
+* Add non-heebie-jeebie-content
+* Animated Armory
+* Missives/The notice board
+* Honed Metal
