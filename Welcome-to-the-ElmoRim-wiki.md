@@ -152,6 +152,7 @@ By default, ElmoRim ships with an LOD based on the *Medium* settings profile in 
 ENB can be a performance hog. This section lists a number of tweaks that improve performance without overtly affecting visual quality.
 
 Open up enbseries.ini in the mod *Berserkyr ENB*. Find and change the following values:
+
 - `ResolutionScale`: Set to 0.30
 - `SourceTexturesScale`: Set to 0.30
 - `SamplingRange`: Set to 0.25
