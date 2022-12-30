@@ -149,16 +149,26 @@ By default, ElmoRim ships with an LOD based on the *Medium* settings profile in 
 - `OnlyLoadFromCache`: Set to false
 - `DynDOLODGrassMode`: Set to 0
 
-## ENB Settings
-If you want to tweak your ENB to improve performance, consider looking at Annakin's [ENB Tips](https://github.com/The-Animonculory/Modding-Resources/blob/main/ENB%20Tips.md) guide. 
+## ENB Settings  
+ENB can be a performance hog. This section lists a number of tweaks that improve performance without overtly affecting visual quality.
+
+Open up enbseries.ini in the mod *Berserkyr ENB*. Find and change the following values:
+- `ResolutionScale`: Set to 0.30
+- `SourceTexturesScale`: Set to 0.30
+- `SamplingRange`: Set to 0.25
+
+>Credit to Lavi Eladriel on the ElmoRim discord for the *Scale*-settings.
+
+Annakin's [ENB Tips](https://github.com/The-Animonculory/Modding-Resources/blob/main/ENB%20Tips.md) offer advice on additional tweaks to improve performance. 
 
 To quote her, here is a short answer to improve performance with an ENB turned on.
+> - Uncheck `EnableDepthOfField`
 > - Uncheck `EnableLens`.
 > - Uncheck `EnableBloom`.
 > - Uncheck `EnableTessellation` in `WATER`.
-> - Uncheck `ComplexFireLights` and `ComplexFireLights`   
+> - Uncheck `ComplexParticleLights`
 >OR  
->   - Uncheck `EnableBigRange` under each of these two settings.
+>   - Uncheck `EnableBigRange` under this setting.
 
 To open the ENB editor, press *F11* in-game.
 
@@ -183,11 +193,10 @@ Anyway, here are the current plans for ElmoRim:
 ### Now
 * Bug fixes
 * Difficulty balancing
+* Visuals and performance
 
 ### Later
 * Tweak animations
-* Visuals and performance
-* Add DOF with Reshade
 
 ### Someday, maybe
 * Add non-heebie-jeebie-content
