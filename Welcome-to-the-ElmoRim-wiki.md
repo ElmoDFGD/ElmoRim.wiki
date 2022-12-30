@@ -75,7 +75,7 @@ The cold system from [Sunhelm - Survival and Needs](https://www.nexusmods.com/sk
 
 #### Carry Weight 
 
-ElmoRim limits the player to 150 points of carry capacity. The only way to increase this limit is through perks, gear or crafting a [Simple Leather Backpack](https://www.nexusmods.com/skyrimspecialedition/mods/42455). Be wary though, while backpacks help fit that final piece of sliced cheese into the players inventory, they also come with a [Backpack Penalty](https://www.nexusmods.com/skyrimspecialedition/mods/57206). This penalty heavily reduces stamina regeneration in combat. *In essence, backpacks are meant to carry loot out of dungeons - not into them.*
+ElmoRim limits the player to 150 points of carry capacity. The only way to increase this limit is through perks, gear, standing stones, spells **or** crafting a [Simple Leather Backpack](https://www.nexusmods.com/skyrimspecialedition/mods/42455). Be wary though, while backpacks help fit that final piece of sliced cheese into the players inventory, they also come with a [Backpack Penalty](https://www.nexusmods.com/skyrimspecialedition/mods/57206). This penalty heavily reduces stamina regeneration in combat. *In essence, backpacks are meant to carry loot out of dungeons - not into them.*
 
 ### Experience:
 [Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751) changes how levelling works in Skyrim. Instead of player level being tied to skill level, experience is now earned through completing quests, discovering new locations and killing enemies.
@@ -88,41 +88,40 @@ ElmoRim does bring any massive new quest mods to Skyrim. Instead the list improv
 
 - [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) improves the pacing of the game by delaying quest progression until certain conditions are met. The conditions can be tweaked in the MCM.
 
-- [College For Non-Mages](https://www.nexusmods.com/skyrim/mods/40430) tweaks the classroom scene, giving the players the option of progressing the questline without being forced to learn a ward spell.
+- [College For Non-Mages](https://www.nexusmods.com/skyrim/mods/40430) tweaks the classroom scene in the quest [First Lessons](https://elderscrolls.fandom.com/wiki/First_Lessons), giving the players the option of progressing the questline without being forced to learn a ward spell.
 > Be careful not to skip any dialogue as it could break the scene.
-
 
 ## What I Wish I Knew When I First Played ElmoRim
 ***GET OP EARLY ESSENTIAL BEGINNERS TIPS ONE SHOT GUIDE***
 
 In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts for any notable differences. However it always helps to have a plan when starting a new playthrough.
 
- 1. Craft a Camping Kit ASAP
+ 1. Craft a Camping Kit ASAP.
 * 2 x Wolf Pelt
 * 1 x Iron Ingot
 * 6 x Leather
 * 6 x Leather Strips
 * Craft at any forge
 
-2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun
+2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun.
 
-3. Bring a Woodcutter's Axe & gear suitable for cold weather
+3. Bring a Woodcutter's Axe & gear suitable for cold weather.
 
-4. Buy a horse - they are good for traversing the landscape and can carry a good bit of loot
+4. Buy a horse - they are good for traversing the landscape and can carry a good bit of loot.
 
-5. Don't loot everything in sight - carry weight is limited
+5. Don't loot everything in sight - carry weight is limited.
 
-6. Quick Light is useful - use it
+6. Quick Light is useful - use it.
 
 7. If the enemy's healthbar is flashing and a metallic sound plays, they can be executed. `Default key: MB3`
 
-8. Vampires assaulting the Dawnguard base should bring a bow
+8. Vampires assaulting the Dawnguard base should bring a bow.
 
-9. Enemies with a gray stamina bar can easily be staggered while they are blocking
+9. Enemies with a gray stamina bar can easily be staggered while they are blocking.
 
 10. Don't try and tackle vampire lairs at level one. Check the [Arena](https://www.nexusmods.com/skyrimspecialedition/mods/33487) modpage to get a sense of approriate levels for different dungeons/quests.
 
-11. Skyrim is a troubled place - [Sidequests Of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/54245?tab=description) let's the player ask anyone if they need help
+11. Skyrim is a troubled place - [Sidequests Of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/54245?tab=description) let's the player ask anyone if they need help.
 
 12. [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329) all puzzle doors. Just activate the keyhole while carrying its matching claw.
 
