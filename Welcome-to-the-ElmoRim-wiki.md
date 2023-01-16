@@ -16,7 +16,7 @@
 # The Hitchhikers Guide To ElmoRim
 
 ## Gameplay
-
+1 
 ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim should be able to jump right in and start playing after reading about the mods listed below. 
 
  ### ElmoRim Control scheme:
