@@ -16,7 +16,7 @@
 # The Hitchhikers Guide To ElmoRim
 
 ## Gameplay
-1 
+
 ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim should be able to jump right in and start playing after reading about the mods listed below. 
 
  ### ElmoRim Control scheme:
@@ -24,38 +24,21 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 
   - ElmoRim features mods that support playing with a controller. However, no pre-configured control scheme is provided and users are encouraged to create their own setup.
   
- ![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/3c345525a25aa963c83edc21d4ff4cc60fae5986/media/ElmoRim%20Keyboard.jpg)
+ ![Untitled](https://user-images.githubusercontent.com/118224262/207449829-c9dcad1b-60ad-44c9-a7c7-3f3a63491564.png)
   
-![Mouse](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim%20Mouse.png)
+![Untitled 2png](https://user-images.githubusercontent.com/118224262/207450522-ea56098c-f856-408a-8466-4492115b6091.png)
 
-  >Control layout may differ between systems and need to be reconfigured. This can be done in-game for all actions except power attacks:
+  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions except power attacks:
   >
-  >* Execute button is defined in the Valhalla Combat MCM.
-  >* Target lock is defined in the True Directional Movement MCM.
+  >* Execute button is defined in the Valhalla Combat MCM
+  >* Target lock is defined in the True Directional Movement MCM
   >
   >Power attacks are configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
-#### Lamas Tiny Hud:
-The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Lamas Tiny Hud](link) is compact, responsive and easy to configure.
+  ### Serio's Cycle Hotkeys
+  Combat in ElmoRim is more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Serio's Cycle Hotkeys](https://www.nexusmods.com/skyrimspecialedition/mods/27184) adds an easy-to-use equipment cycle system.
 
-An overview of it's functions:
-
-* A total of 8 equip sets can be configured. 
-* The widget displays 4 sets at a time. Switch by pressing the *Toggle key*. Default `5`  
-
-To edit a set (or page, as the author calls it):
-* Hold corresponding key. 
-  - Default key: `1` for left
-  - Default key: `2` for top
-  - Default key: `3` for right
-  - Default key: `4` for bottom
-* When a message is displayed in the top right corner, open up the inventory/spells menu.
-* Add items/spells/powers by equipping them in the left/right hand.
-* Exit editing mode by pressing the same key again.
- 
  >Read the modpage carefully and experiment in game. It takes a while to get used to this way of equipping, but it offers a flexibility far superior to vanilla. 
- 
- > SPECIAL CASE: Switching from sets with spells in off-hand to a set with only a **one-handed** weapon in the right hand + **empty** left hand is best done using SKYUI's group functions. Group 1 is preconfigured to support this.
 
   ### ElmoRim Combat:  
 ElmoRim comes with all the bells and whistles in this department. 
@@ -101,7 +84,7 @@ ElmoRim limits the player to 150 points of carry capacity. The only way to incre
 The best mod for horse management in Skyrim. [Simplest Horses](https://www.nexusmods.com/skyrimspecialedition/mods/54225) gives the player the ability to have the horse follow,wait and stash items with a single button. If the crosshair is aimed at the horse, pressing the button opens the horses inventory. Otherwise it triggers the horse whistle, telling the horse to wait/follow.
 
 ### Quest mods
-ElmoRim does not bring any massive new quest mods to Skyrim. Instead the list improves vanilla quests by enhancing consistency, timing and player choices.
+ElmoRim does bring any massive new quest mods to Skyrim. Instead the list improves vanilla quests by enhancing consistency, timing and player choices.
 
 - [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) improves the pacing of the game by delaying quest progression until certain conditions are met. The conditions can be tweaked in the MCM.
 
@@ -124,7 +107,7 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 3. Bring a Woodcutter's Axe & gear suitable for cold weather.
 
-4. Buy a horse - they are useful for traversing the landscape and can carry a good bit of loot.
+4. Buy a horse - they are good for traversing the landscape and can carry a good bit of loot.
 
 5. Don't loot everything in sight - carry weight is limited.
 
@@ -140,7 +123,7 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 11. Skyrim is a troubled place - [Sidequests Of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/54245?tab=description) let's the player ask anyone if they need help.
 
-12. [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329) all puzzle doors. Just activate a keyhole while carrying its matching claw.
+12. [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329) all puzzle doors. Just activate the keyhole while carrying its matching claw.
 
 # Tweaking the Game Settings
 
@@ -150,26 +133,44 @@ To get some more FPS or better visuals, tweak the following values in BethINI.
 
 - `Visuals>Grass Density`: Change to 60 for more FPS or 20 for more dense grass
 
-The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option. This is done in *SSEDisplayTweaks.ini* in the mod *SSE Display Tweaks - High Performance Configuration*.
-- `Resolution`: Change to 2560x1440
-> ElmoRim doesn't utilize borderless upscaling. As such the monitor's resolution must be set to match the chosen game resolution.
+The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option.
+- `Basic>Resolution`: Change to 2560x1440
 
 ## LOD
-By default, ElmoRim ships with an LOD based on the *High* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Users looking to increase FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with *medium* or *low*.
-> Make sure to disable all mods under the *Map*-separator before generating LOD.
+By default, ElmoRim ships with an LOD based on the *Medium* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Still, users with enough headroom in terms of FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with higher quality, 3D tree models and even distant grass.
 
 ## Grass
- Users who want to completley tank their FPS can generate LODs with distant grass. To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. 
+ To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. This is only recommended for users with FPS to spare.
+
  To improve performance, make these changes to *Grasscontrol.config.txt* in the mod *No Grass In Objects*:
 - `UseGrassCache`: Set to false
 - `ExtendGrassDistance`: Set to false
 - `OnlyLoadFromCache`: Set to false
 - `DynDOLODGrassMode`: Set to 0
 
-## Skyrim Upscaler 
-The upscaling is set to *Balanced* by default. Press `End` to toggle the UI and alter the quality. 
-- `Quality level`: Set to Performance to increase FPS.
+## ENB Settings  
+ENB can be a performance hog. This section lists a number of tweaks that improve performance without overtly affecting visual quality.
 
+Open up enbseries.ini in the mod *Berserkyr ENB*. Find and change the following values:
+
+- `ResolutionScale`: Set to 0.30
+- `SourceTexturesScale`: Set to 0.30
+- `SamplingRange`: Set to 0.25
+
+>Credit to Lavi Eladriel on the ElmoRim discord for the *Scale*-settings.
+
+Annakin's [ENB Tips](https://github.com/The-Animonculory/Modding-Resources/blob/main/ENB%20Tips.md) offer advice on additional tweaks to improve performance. 
+
+To quote her, here is a short answer to improve performance with an ENB turned on.
+> - Uncheck `EnableDepthOfField`
+> - Uncheck `EnableLens`.
+> - Uncheck `EnableBloom`.
+> - Uncheck `EnableTessellation` in `WATER`.
+> - Uncheck `ComplexParticleLights`
+>OR  
+>   - Uncheck `EnableBigRange` under this setting.
+
+To open the ENB editor, press *F11* in-game.
 
 
 # Development
