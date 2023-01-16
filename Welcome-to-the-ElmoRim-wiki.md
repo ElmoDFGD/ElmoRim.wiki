@@ -35,16 +35,29 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   >
   >Power attacks are configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
-#### Elden Equip:
-The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. Elden Equip Does just that by providing a system inspired by Elden Ring where the left and right hand can be cycled independently. The same goes for items and powers.
+#### Lamas Tiny Hud:
+The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Lamas Tiny Hud](link) is compact, responsive and easy to configure.
 
-To add an item to a cycle:
-* Hold the *Equipment Cycle Editor* key. Default key: `G`. 
-* When the widget turns white, open up the inventory/spells menu.
+An overview of it's functions:
+
+* A total of 8 equip sets can be configured. 
+* The widget displays 4 sets at a time. Switch by pressing the *Toggle key*. Default `5`  
+
+To edit a set (or page, as the author calls it):
+* Hold corresponding key. 
+  - Default key: `1` for left
+  - Default key: `2` for top
+  - Default key: `3` for right
+  - Default key: `4` for bottom
+* When a message is displayed in the top right corner, open up the inventory/spells menu.
 * Add items/spells/powers by equipping them in the left/right hand.
-* Exit editing mode by holding the editor key again.
-
+* Exit editing mode by pressing the same key again.
+ 
  >Read the modpage carefully and experiment in game. It takes a while to get used to this way of equipping, but it offers a flexibility far superior to vanilla. 
+ 
+ > SPECIAL CASE: Switching from sets with spells in off-hand to a set with only a **one-handed** weapon in the right hand + **empty** left hand is best done using SKYUI's group functions. Group 1 is preconfigured to support this.
+
+  
 
   ### ElmoRim Combat:  
 ElmoRim comes with all the bells and whistles in this department. 
