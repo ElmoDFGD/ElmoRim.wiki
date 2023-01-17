@@ -6,6 +6,7 @@
     - [What I Wish I Knew When I First Played ElmoRIM](#what-i-wish-i-knew-when-i-first-played-elmorim)
 - [Tweaking the Game Settings](#tweaking-the-game-settings)
     - [BethINI](#bethini)
+    - [Resolution](#resolution)
     - [LOD](#LOD)
     - [ENB Settings](#enb-settings)
 - [Development](#development)
@@ -17,14 +18,17 @@
 
 ## Gameplay
 
+
 ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim should be able to jump right in and start playing after reading about the mods listed below. 
 
- ### ElmoRim Control scheme:
-  - The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
+### ElmoRim Control scheme:
+* The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
 
-  - ElmoRim features mods that support playing with a controller. However, no pre-configured control scheme is provided and users are encouraged to create their own setup.
+* Hotkeys 1-5 are dedicated to managing equip sets. 6-8 work the same way as in vanilla. Read more [below](#lamas-tiny-hud).
+
+* ElmoRim features mods that support playing with a controller. However, no pre-configured control scheme is provided and users are encouraged to create their own setup.
   
- ![Untitled](https://user-images.githubusercontent.com/118224262/207449829-c9dcad1b-60ad-44c9-a7c7-3f3a63491564.png)
+ ![Keyboard](https://github.com/ElmoDFGD/ElmoRim/blob/main/media/ElmoRimKeyboard0_2_0.png?raw=true)
   
 ![Untitled 2png](https://user-images.githubusercontent.com/118224262/207450522-ea56098c-f856-408a-8466-4492115b6091.png)
 
@@ -35,10 +39,26 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   >
   >Power attacks are configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
-  ### Serio's Cycle Hotkeys
-  Combat in ElmoRim is more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Serio's Cycle Hotkeys](https://www.nexusmods.com/skyrimspecialedition/mods/27184) adds an easy-to-use equipment cycle system.
+#### Lamas Tiny Hud:
+The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Lamas Tiny Hud](https://www.nexusmods.com/skyrimspecialedition/mods/82545) is compact, responsive and easy to configure.
 
- >Read the modpage carefully and experiment in game. It takes a while to get used to this way of equipping, but it offers a flexibility far superior to vanilla. 
+An overview of it's functions:
+
+* A total of 8 equip sets can be configured. 
+* The widget displays 4 sets at a time. Switch by pressing the *Toggle key*. Default key `5`.  
+* Potions, foods and powers can all be added to equip sets.
+
+To edit an equip set (or page, as the author calls it):
+* Hold corresponding key. 
+  - Default key: `1` for left
+  - Default key: `2` for top
+  - Default key: `3` for right
+  - Default key: `4` for bottom
+* When a message is displayed in the top right corner, open up the inventory/spells menu.
+* Add items/spells/powers by equipping them in the left/right hand.
+* Exit editing mode by pressing the same key again.
+ 
+ > Read the modpage and check out [this video](https://youtu.be/zW4MIJSzqQ4) made by the author.
 
   ### ElmoRim Combat:  
 ElmoRim comes with all the bells and whistles in this department. 
@@ -103,8 +123,8 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 * 6 x Leather Strips
 * Craft at any forge
 
-2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun.
-
+2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun.  
+   
 3. Bring a Woodcutter's Axe & gear suitable for cold weather.
 
 4. Buy a horse - they are good for traversing the landscape and can carry a good bit of loot.
@@ -133,15 +153,17 @@ To get some more FPS or better visuals, tweak the following values in BethINI.
 
 - `Visuals>Grass Density`: Change to 60 for more FPS or 20 for more dense grass
 
-The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option.
-- `Basic>Resolution`: Change to 2560x1440
+## Resolution
+The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option. This is done in *SSEDisplayTweaks.ini* in the mod *SSE Display Tweaks - High Performance Configuration*.
+- `Resolution`: Change to 2560x1440
+> ElmoRim doesn't utilize borderless upscaling. As such the monitor's resolution must be set to match the chosen game resolution.
 
 ## LOD
-By default, ElmoRim ships with an LOD based on the *Medium* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Still, users with enough headroom in terms of FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with higher quality, 3D tree models and even distant grass.
+By default, ElmoRim ships with an LOD based on the *High* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Users looking to increase FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with *medium* or *low* settings.
+> Disable all mods under the *Map*-separator before generating LOD.
 
 ## Grass
- To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. This is only recommended for users with FPS to spare.
-
+ Users who want to completly tank their FPS can generate LODs with distant grass. To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. 
  To improve performance, make these changes to *Grasscontrol.config.txt* in the mod *No Grass In Objects*:
 - `UseGrassCache`: Set to false
 - `ExtendGrassDistance`: Set to false
