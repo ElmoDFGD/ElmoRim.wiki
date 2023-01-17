@@ -19,12 +19,14 @@
 
 ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim should be able to jump right in and start playing after reading about the mods listed below. 
 
- ### ElmoRim Control scheme:
-  - The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
+### ElmoRim Control scheme:
+* The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
 
-  - ElmoRim features mods that support playing with a controller. However, no pre-configured control scheme is provided and users are encouraged to create their own setup.
+* Hotkeys 1-5 are dedicated to managing equip sets. 6-8 work the same way as in vanilla. Read more [below](#lamas-tiny-hud).
+
+* ElmoRim features mods that support playing with a controller. However, no pre-configured control scheme is provided and users are encouraged to create their own setup.
   
- ![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/3c345525a25aa963c83edc21d4ff4cc60fae5986/media/ElmoRim%20Keyboard.jpg)
+ ![Keyboard](https://github.com/ElmoDFGD/ElmoRim/blob/main/media/ElmoRimKeyboard0_2_0.png?raw=true)
   
 ![Mouse](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim%20Mouse.png)
 
@@ -36,14 +38,15 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   >Power attacks are configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
 #### Lamas Tiny Hud:
-The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Lamas Tiny Hud](link) is compact, responsive and easy to configure.
+The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Lamas Tiny Hud](https://www.nexusmods.com/skyrimspecialedition/mods/82545) is compact, responsive and easy to configure.
 
 An overview of it's functions:
 
 * A total of 8 equip sets can be configured. 
-* The widget displays 4 sets at a time. Switch by pressing the *Toggle key*. Default `5`  
+* The widget displays 4 sets at a time. Switch by pressing the *Toggle key*. Default key `5`.  
+* Potions, foods and powers can all be added to equip sets.
 
-To edit a set (or page, as the author calls it):
+To edit an equip set (or page, as the author calls it):
 * Hold corresponding key. 
   - Default key: `1` for left
   - Default key: `2` for top
@@ -53,9 +56,9 @@ To edit a set (or page, as the author calls it):
 * Add items/spells/powers by equipping them in the left/right hand.
 * Exit editing mode by pressing the same key again.
  
- >Read the modpage carefully and experiment in game. It takes a while to get used to this way of equipping, but it offers a flexibility far superior to vanilla. 
+ > Read the modpage and check out [this video](https://youtu.be/zW4MIJSzqQ4) made by the author.
  
- > SPECIAL CASE: Switching from sets with spells in off-hand to a set with only a **one-handed** weapon in the right hand + **empty** left hand is best done using SKYUI's group functions. Group 1 is preconfigured to support this.
+ > SPECIAL CASE: Switching from sets with spells in off-hand to a set with only a **one-handed weapon in the right hand** + **empty left hand** is best done using SKYUI's group functions. Group 1 is preconfigured to support this.
 
   ### ElmoRim Combat:  
 ElmoRim comes with all the bells and whistles in this department. 
@@ -120,8 +123,8 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 * 6 x Leather Strips
 * Craft at any forge
 
-2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun.
-
+2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun.  
+   
 3. Bring a Woodcutter's Axe & gear suitable for cold weather.
 
 4. Buy a horse - they are useful for traversing the landscape and can carry a good bit of loot.
@@ -159,7 +162,7 @@ By default, ElmoRim ships with an LOD based on the *High* settings profile in Dy
 > Make sure to disable all mods under the *Map*-separator before generating LOD.
 
 ## Grass
- Users who want to completley tank their FPS can generate LODs with distant grass. To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. 
+ Users who want to completly tank their FPS can generate LODs with distant grass. To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. 
  To improve performance, make these changes to *Grasscontrol.config.txt* in the mod *No Grass In Objects*:
 - `UseGrassCache`: Set to false
 - `ExtendGrassDistance`: Set to false
