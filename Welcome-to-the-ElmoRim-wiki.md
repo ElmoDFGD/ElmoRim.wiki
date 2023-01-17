@@ -158,8 +158,8 @@ The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@6
 > ElmoRim doesn't utilize borderless upscaling. As such the monitor's resolution must be set to match the chosen game resolution.
 
 ## LOD
-By default, ElmoRim ships with an LOD based on the *High* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Users looking to increase FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with *medium* or *low*.
-> Make sure to disable all mods under the *Map*-separator before generating LOD.
+By default, ElmoRim ships with an LOD based on the *High* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Users looking to increase FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with *medium* or *low* settings.
+> Disable all mods under the *Map*-separator before generating LOD.
 
 ## Grass
  Users who want to completly tank their FPS can generate LODs with distant grass. To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. 
