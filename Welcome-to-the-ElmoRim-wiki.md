@@ -21,7 +21,7 @@
 
 ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim should be able to jump right in and start playing after reading about the mods listed below. 
 
-### ElmoRim Control scheme:
+### ElmoRim Control scheme
 * The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
 
 * Hotkeys 1-5 are dedicated to managing equip sets. 6-8 work the same way as in vanilla. Read more [below](#lamas-tiny-hud).
@@ -39,7 +39,7 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   >
   >Power attacks are configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
 
-#### Lamas Tiny Hud:
+#### Lamas Tiny Hud
 The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Lamas Tiny Hud](https://www.nexusmods.com/skyrimspecialedition/mods/82545) is compact, responsive and easy to configure.
 
 An overview of it's functions:
@@ -60,7 +60,7 @@ To edit an equip set (or page, as the author calls it):
  
  > Read the modpage and check out [this video](https://youtu.be/zW4MIJSzqQ4) made by the author.
 
-  ### ElmoRim Combat:  
+  ### ElmoRim Combat 
 ElmoRim comes with all the bells and whistles in this department. 
 * [Attack - MCO|DXP](https://www.skyrim-guild.com/mods/attack) creates a smooth flow by adding movement to all attack animations. 
 >One feature of Attack - MCO|DXP is that all non-power attacks are now performed via LMB. RMB is for blocking and casting spells equipped in the left hand.
@@ -72,7 +72,7 @@ ElmoRim comes with all the bells and whistles in this department.
 * [Valravn - Integrated Combat of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/53869) Adds attacks of opportunity (such as attacking a staggered opponent) and brings a number of balance improvements.
 * [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579) Adss the ability to perform a counter attack after blocking a hit akin to Elden Rings guard counter. Simply press the power attack button after a successful block.
 
-### ElmoRim Lite Needs:
+### ElmoRim Lite Needs
 One goal of ElmoRim is to increase immersion without adding complexity. To this end, ElmoRim comes with a unique setup for survival elements, seamlessly integrated into the general gameplay. 
 
 #### Sleep
