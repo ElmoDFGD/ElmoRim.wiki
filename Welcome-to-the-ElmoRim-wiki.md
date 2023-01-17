@@ -6,6 +6,7 @@
     - [What I Wish I Knew When I First Played ElmoRIM](#what-i-wish-i-knew-when-i-first-played-elmorim)
 - [Tweaking the Game Settings](#tweaking-the-game-settings)
     - [BethINI](#bethini)
+    - [Resolution](#resolution)
     - [LOD](#LOD)
     - [ENB Settings](#enb-settings)
 - [Development](#development)
