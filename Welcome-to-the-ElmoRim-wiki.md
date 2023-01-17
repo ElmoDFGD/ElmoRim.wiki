@@ -153,6 +153,7 @@ To get some more FPS or better visuals, tweak the following values in BethINI.
 
 - `Visuals>Grass Density`: Change to 60 for more FPS or 20 for more dense grass
 
+## Resolution
 The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option. This is done in *SSEDisplayTweaks.ini* in the mod *SSE Display Tweaks - High Performance Configuration*.
 - `Resolution`: Change to 2560x1440
 > ElmoRim doesn't utilize borderless upscaling. As such the monitor's resolution must be set to match the chosen game resolution.
