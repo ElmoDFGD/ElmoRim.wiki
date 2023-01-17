@@ -58,8 +58,6 @@ To edit an equip set (or page, as the author calls it):
 * Exit editing mode by pressing the same key again.
  
  > Read the modpage and check out [this video](https://youtu.be/zW4MIJSzqQ4) made by the author.
- 
- > SPECIAL CASE: Switching from sets with spells in off-hand to a set with only a **one-handed weapon in the right hand** + **empty left hand** is best done using SKYUI's group functions. Group 1 is preconfigured to support this.
 
   ### ElmoRim Combat:  
 ElmoRim comes with all the bells and whistles in this department. 
