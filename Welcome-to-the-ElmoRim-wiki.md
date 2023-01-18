@@ -28,9 +28,9 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 
 * ElmoRim features mods that support playing with a controller. However, no pre-configured control scheme is provided and users are encouraged to create their own setup.
   
- ![Keyboard](https://github.com/ElmoDFGD/ElmoRim/blob/main/media/ElmoRimKeyboard0_2_0.png?raw=true)
+ ![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRimKeyboard0_2_1.png)
   
-![Untitled 2png](https://user-images.githubusercontent.com/118224262/207450522-ea56098c-f856-408a-8466-4492115b6091.png)
+![Mouse](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim%20Mouse.png)
 
   >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions except power attacks:
   >
@@ -70,7 +70,7 @@ ElmoRim comes with all the bells and whistles in this department.
 * [SCAR - Skyrim Combos AI Revolution](https://www.nexusmods.com/skyrimspecialedition/mods/72014) makes enemies use attacks in the same way that MCO does for the player.
 * [TK Dodge RE](https://www.nexusmods.com/skyrimspecialedition/mods/56956) adds dodging. Default key: `Spacebar`
 * [Valravn - Integrated Combat of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/53869) Adds attacks of opportunity (such as attacking a staggered opponent) and brings a number of balance improvements.
-* [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579) Adss the ability to perform a counter attack after blocking a hit akin to Elden Rings guard counter. Simply press the power attack button after a successful block.
+* [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579) Adss the ability to perform a counter attack after blocking a hit, akin to Elden Rings guard counter. Simply press the power attack button after a successful block.
 
 ### ElmoRim Lite Needs
 One goal of ElmoRim is to increase immersion without adding complexity. To this end, ElmoRim comes with a unique setup for survival elements, seamlessly integrated into the general gameplay. 
@@ -85,7 +85,7 @@ The mod [Incremental Injuries](https://www.nexusmods.com/skyrimspecialedition/mo
   >These two mods can be disabled if the vanilla system is preferred.
 
 #### Eat/Drink
-[Apothecary - Food and Drink Addon](https://www.nexusmods.com/skyrimspecialedition/mods/52130) alters food and drink to make them give long lasting passive regeneration buffs. The buffs are very well balanced and incentivize eating and drinking regularly without making the buffs OP.   
+[Apothecary - Food and Drink Addon](https://www.nexusmods.com/skyrimspecialedition/mods/52130) alters food and drink to make them give long lasting, passive regeneration buffs. The buffs are balanced to incentivize eating and drinking regularly without being OP.   
 
 #### Cold
 The cold system from [Sunhelm - Survival and Needs](https://www.nexusmods.com/skyrimspecialedition/mods/39414) is used to reward preparation and increase immersion. Other Sunhelm mechanics are disabled.
@@ -158,6 +158,11 @@ The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@6
 - `Resolution`: Change to 2560x1440
 > ElmoRim doesn't utilize borderless upscaling. As such the monitor's resolution must be set to match the chosen game resolution.
 
+## Upscaling quality 
+Upscaling quality can make a few frames of difference. *Balanced* is the default settings. It can be changed in-game through the Upscaler GUI. Default key: `End`.
+
+- `Upscale type`: Set to performance for more FPS or quality for better resolution.
+
 ## LOD
 By default, ElmoRim ships with an LOD based on the *High* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Users looking to increase FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with *medium* or *low* settings.
 > Disable all mods under the *Map*-separator before generating LOD.
@@ -169,30 +174,6 @@ By default, ElmoRim ships with an LOD based on the *High* settings profile in Dy
 - `ExtendGrassDistance`: Set to false
 - `OnlyLoadFromCache`: Set to false
 - `DynDOLODGrassMode`: Set to 0
-
-## ENB Settings  
-ENB can be a performance hog. This section lists a number of tweaks that improve performance without overtly affecting visual quality.
-
-Open up enbseries.ini in the mod *Berserkyr ENB*. Find and change the following values:
-
-- `ResolutionScale`: Set to 0.30
-- `SourceTexturesScale`: Set to 0.30
-- `SamplingRange`: Set to 0.25
-
->Credit to Lavi Eladriel on the ElmoRim discord for the *Scale*-settings.
-
-Annakin's [ENB Tips](https://github.com/The-Animonculory/Modding-Resources/blob/main/ENB%20Tips.md) offer advice on additional tweaks to improve performance. 
-
-To quote her, here is a short answer to improve performance with an ENB turned on.
-> - Uncheck `EnableDepthOfField`
-> - Uncheck `EnableLens`.
-> - Uncheck `EnableBloom`.
-> - Uncheck `EnableTessellation` in `WATER`.
-> - Uncheck `ComplexParticleLights`
->OR  
->   - Uncheck `EnableBigRange` under this setting.
-
-To open the ENB editor, press *F11* in-game.
 
 
 # Development
