@@ -169,7 +169,7 @@ By default, ElmoRim ships with an LOD based on the *High* settings profile in Dy
 
 ## Grass
  Users who want to completly tank their FPS can generate LODs with distant grass. To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. 
- To improve performance, make these changes to *Grasscontrol.config.txt* in the mod *No Grass In Objects*:
+ Those looking to improve performance should make these changes to *Grasscontrol.config.txt* in the mod *No Grass In Objects*:
 - `UseGrassCache`: Set to false
 - `ExtendGrassDistance`: Set to false
 - `OnlyLoadFromCache`: Set to false
