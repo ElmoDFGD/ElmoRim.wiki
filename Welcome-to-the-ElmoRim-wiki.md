@@ -1,14 +1,16 @@
 # Table of Contents
     
-- [The Hitchhikers Guide To ElmoRim](#the-hitchikers-guide-to-elmorim)
+- [The hitchhikers guide to ElmoRim](#the-hitchikers-guide-to-elmorim)
     - [Gameplay](#gameplay)
-    - [MCM Customization](#optional-mcm-customization)
-    - [What I Wish I Knew When I First Played ElmoRIM](#what-i-wish-i-knew-when-i-first-played-elmorim)
-- [Tweaking the Game Settings](#tweaking-the-game-settings)
+    - [MCM customization](#optional-mcm-customization)
+    - [What i wish i knew when i first played ElmoRim](#what-i-wish-i-knew-when-i-first-played-elmorim)
+- [Tweaking the game settings](#tweaking-the-game-settings)
+    - [Resolution](#resolution)
+    - [Upscaling quality](#upscaling-quality)
     - [BethINI](#bethini)
     - [Resolution](#resolution)
     - [LOD](#LOD)
-    - [ENB Settings](#enb-settings)
+    - [Grass](#grass)
 - [Development](#development)
     - [Known issues](#known-issues)
     - [Roadmap](#roadmap)
@@ -111,7 +113,7 @@ ElmoRim does not bring any massive new quest mods to Skyrim. Instead the list im
 - [College For Non-Mages](https://www.nexusmods.com/skyrim/mods/40430) tweaks the classroom scene in the quest [First Lessons](https://elderscrolls.fandom.com/wiki/First_Lessons), giving the players the option of progressing the questline without being forced to learn a ward spell.
 > Be careful not to skip any dialogue as it could break the scene.
 
-## What I Wish I Knew When I First Played ElmoRim
+## What i wish i knew when i first played ElmoRim
 ***GET OP EARLY ESSENTIAL BEGINNERS TIPS ONE SHOT GUIDE***
 
 In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts for any notable differences. However it always helps to have a plan when starting a new playthrough.
@@ -145,7 +147,7 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 12. [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329) all puzzle doors. Just activate the keyhole while carrying its matching claw.
 
-# Tweaking the Game Settings
+# Tweaking the game settings
 
 ## BethINI
 
@@ -196,10 +198,11 @@ Anyway, here are the current plans for ElmoRim:
 ### Now
 * Bug fixes
 * Difficulty balancing
-* Visuals and performance
 
 ### Later
-* Tweak animations
+* Animated Armory
+* Cities of the North
+* Northern roads
 
 ### Someday, maybe
 * Add non-heebie-jeebie-content
