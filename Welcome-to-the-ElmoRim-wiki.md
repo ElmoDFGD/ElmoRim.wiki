@@ -2,13 +2,11 @@
     
 - [The hitchhikers guide to ElmoRim](#the-hitchikers-guide-to-elmorim)
     - [Gameplay](#gameplay)
-    - [MCM customization](#optional-mcm-customization)
-    - [What i wish i knew when i first played ElmoRim](#what-i-wish-i-knew-when-i-first-played-elmorim)
+    - [What I wish I knew when I first played ElmoRim](#what-i-wish-i-knew-when-i-first-played-elmorim)
 - [Tweaking the game settings](#tweaking-the-game-settings)
-    - [Resolution](#resolution)
-    - [Upscaling quality](#upscaling-quality)
     - [BethINI](#bethini)
     - [Resolution](#resolution)
+    - [Upscaling quality](#upscaling-quality)
     - [LOD](#LOD)
     - [Grass](#grass)
 - [Development](#development)
@@ -28,9 +26,9 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 
 * Hotkeys 1-5 are dedicated to managing equip sets. 6-8 work the same way as in vanilla. Read more [below](#lamas-tiny-hud).
 
-* ElmoRim features mods that support playing with a controller. However, no pre-configured control scheme is provided and users are encouraged to create their own setup.
+* ElmoRim features mods that support playing with a controller, [Custom Gamepad Control Map](https://www.nexusmods.com/skyrimspecialedition/mods/16057) provides a base setup for users to configure.
   
- ![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRimKeyboard0_2_1.png)
+ ![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRimKeyboard1_0_0.png)
   
 ![Mouse](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim%20Mouse.png)
 
@@ -44,23 +42,40 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 #### Lamas Tiny Hud
 The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Lamas Tiny Hud](https://www.nexusmods.com/skyrimspecialedition/mods/82545) is compact, responsive and easy to configure.
 
-An overview of it's functions:
+##### Overview:
 
-* A total of 8 equip sets can be configured. 
-* The widget displays 4 sets at a time. Switch by pressing the *Toggle key*. Default key `5`.  
-* Potions, foods and powers can all be added to equip sets.
-
-To edit an equip set (or page, as the author calls it):
-* Hold corresponding key. 
+* 4 slots that hold up to 5 items/spells each. 
+* Cycle through a slot by pressing the corresponding key.  
   - Default key: `1` for left
   - Default key: `2` for top
   - Default key: `3` for right
   - Default key: `4` for bottom
+* Potions, foods and powers can all be added to slots.
+* Instant cast functionality in top slot. Default key: `F`.
+
+##### Configuration
+
+To add an item to a slot:
+* Hold corresponding key. 
 * When a message is displayed in the top right corner, open up the inventory/spells menu.
 * Add items/spells/powers by equipping them in the left/right hand.
 * Exit editing mode by pressing the same key again.
- 
- > Read the modpage and check out [this video](https://youtu.be/zW4MIJSzqQ4) made by the author.
+
+To remove an item from a slot:
+* Open up the MCM.
+* Go to *Pages>Position Select* and choose the slot to be edited.
+* Use the *Page List* to select the item that is to be removed.
+* Click `Reset Slot`.
+
+To add an unarmed option to a slot:
+* Open up the MCM.
+* Go to *Pages>Position Select* and choose the slot to be edited.
+* Click `Add Unarmed`.
+
+
+ > Read the modpage, experiment in-game and check out [the videos](https://www.nexusmods.com/skyrimspecialedition/mods/82545?tab=videos) provided by the author.
+
+ >Pro tip: Support spells such as Oakflesh are excellent candidates for the top slot. This frees up space in the Left/Right slots, allowing for a smoother experience when switching mid-combat.
 
   ### ElmoRim Combat 
 ElmoRim comes with all the bells and whistles in this department. 
@@ -113,7 +128,7 @@ ElmoRim does not bring any massive new quest mods to Skyrim. Instead the list im
 - [College For Non-Mages](https://www.nexusmods.com/skyrim/mods/40430) tweaks the classroom scene in the quest [First Lessons](https://elderscrolls.fandom.com/wiki/First_Lessons), giving the players the option of progressing the questline without being forced to learn a ward spell.
 > Be careful not to skip any dialogue as it could break the scene.
 
-## What i wish i knew when i first played ElmoRim
+## What I wish I knew when I first played ElmoRim
 ***GET OP EARLY ESSENTIAL BEGINNERS TIPS ONE SHOT GUIDE***
 
 In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts for any notable differences. However it always helps to have a plan when starting a new playthrough.
@@ -203,9 +218,9 @@ Anyway, here are the current plans for ElmoRim:
 * Animated Armory
 * Cities of the North
 * Northern roads
+* Master the summit
 
 ### Someday, maybe
 * Add non-heebie-jeebie-content
-* Animated Armory
 * Missives/The notice board
 * Honed Metal
