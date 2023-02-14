@@ -36,8 +36,7 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
   >
   >* Execute button is defined in the Valhalla Combat MCM
   >* Target lock is defined in the True Directional Movement MCM
-  >
-  >Power attacks are configured in OneClickPowerAttack.ini in the mod One Click Power Attack. Change *ForceRightKey* to the appropriate key. DX scan codes can be found [here](https://www.creationkit.com/index.php?title=Input_Script#DXScanCodes). 
+  >* Power attacks are configured in the  One Click Power Attack MCM. Change *ForceRightKey* to the appropriate key. 
 
 #### Lamas Tiny Hud
 The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Lamas Tiny Hud](https://www.nexusmods.com/skyrimspecialedition/mods/82545) is compact, responsive and easy to configure.
