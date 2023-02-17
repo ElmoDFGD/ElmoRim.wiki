@@ -9,6 +9,8 @@
     - [Upscaling quality](#upscaling-quality)
     - [LOD](#LOD)
     - [Grass](#grass)
+- [Troubleshooting](#troubleshooting)
+    - [Brute force method](#brute-force-method)    
 - [Development](#development)
     - [Known issues](#known-issues)
     - [Roadmap](#roadmap)
@@ -191,6 +193,29 @@ By default, ElmoRim ships with an LOD based on the *High* settings profile in Dy
 - `OnlyLoadFromCache`: Set to false
 - `DynDOLODGrassMode`: Set to 0
 
+# Troubleshooting
+If an error/weird behavior/poor performance is encountered that can't be reproduced by other users on the ElmoRim discord, check the following:
+
+* Launch Skyrim via Steam to ensure the base game runs OK.
+* Double check that all installation instructions were followed correctly. 9 out of 10 errors are caused by missing a step.
+* Something was corrupted during the WJ installation. Reinstall the list.
+* If all else fails, use the Brute force method below.
+## Brute force method
+All user setups are different, sometimes certain mods simply don't play nice for some users. To identify what mods are causing issues, perform the following steps:
+1. Create a new profile in MO2
+2. Disable all mods **EXCEPT unofficial performance optimized textures AKA (UPOT)**
+3. Run a Clear-command via the Root Builder plugin
+![RootClear](https://github.com/ElmoDFGD/ElmoRim/blob/main/media/RootClear.png?raw=true) 
+4. Empty the MO2 Overwrite folder
+5. Launch the ElmoRim executable
+6. If the game still crashes then this error is unrelated to ElmoRim and no further support will be offered.
+7. If the game launches:  Enable all mods one separator at a time
+8. Run a Build command
+9. Sync all plugins via the Sync Plugins plugin
+10. Rinse and repeat until the game crashes. 
+11. Disable half the mods under the separator>Launch>Repeat until the culprit is found.
+12. Switch back to the ElmoRim profile>Disable the problematic mod>Launch.
+13. Repeat steps 7-12 until all problematic mods have been found.  
 
 # Development
 ## Known Issues
