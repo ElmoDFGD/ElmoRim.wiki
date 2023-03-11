@@ -230,7 +230,7 @@ For all my years of modding Skyrim I have only found three mods that deliver a s
 * [Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461)
 * [The Forgotten City](https://www.nexusmods.com/skyrimspecialedition/mods/1179)
 
-So IF new content is added to ElmoRim, it will be these mods.
+ So IF new content were to be added to ElmoRim, it would be these mods. However, LotD is a massive addition and as such will probably never fit into the ElmoRim idea of a compact setup.
 
 Anyway, here are the current plans for ElmoRim:
 
@@ -240,11 +240,8 @@ Anyway, here are the current plans for ElmoRim:
 
 ### Later
 * Animated Armory
-* Cities of the North
-* Northern roads
-* Master the summit
+* Parallax 
 
 ### Someday, maybe
-* Add non-heebie-jeebie-content
 * Missives/The notice board
 * Honed Metal
