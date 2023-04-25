@@ -43,40 +43,9 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 #### Lamas Tiny Hud
 The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Lamas Tiny Hud](https://www.nexusmods.com/skyrimspecialedition/mods/82545) is compact, responsive and easy to configure.
 
-##### Overview:
-
-* 4 slots that hold up to 5 items/spells each. 
-* Cycle through a slot by pressing the corresponding key.  
-  - Default key: `1` for left
-  - Default key: `2` for top
-  - Default key: `3` for right
-  - Default key: `4` for bottom
-* Potions, foods and powers can all be added to slots.
-* Instant cast functionality in top slot. Default key: `F`.
-
-##### Configuration
-
-To add an item to a slot:
-* Hold corresponding key. 
-* When a message is displayed in the top right corner, open up the inventory/spells menu.
-* Add items/spells/powers by equipping them in the left/right hand.
-* Exit editing mode by pressing the same key again.
-
-To remove an item from a slot:
-* Open up the MCM.
-* Go to *Pages>Position Select* and choose the slot to be edited.
-* Use the *Page List* to select the item that is to be removed.
-* Click `Reset Slot`.
-
-To add an unarmed option to a slot:
-* Open up the MCM.
-* Go to *Pages>Position Select* and choose the slot to be edited.
-* Click `Add Unarmed`.
-
-
  > Read the modpage, experiment in-game and check out [the videos](https://www.nexusmods.com/skyrimspecialedition/mods/82545?tab=videos) provided by the author.
 
- >Pro tip: Support spells such as Oakflesh are excellent candidates for the top slot. This frees up space in the Left/Right slots, allowing for a smoother experience when switching mid-combat.
+ > Pro tip: Support spells such as Oakflesh are excellent candidates for the top slot. This frees up space in the Left/Right slots, allowing for a smoother experience when switching mid-combat.
 
   ### ElmoRim Combat 
 ElmoRim comes with all the bells and whistles in this department. 
@@ -106,7 +75,7 @@ The mod [Incremental Injuries](https://www.nexusmods.com/skyrimspecialedition/mo
 [Apothecary - Food and Drink Addon](https://www.nexusmods.com/skyrimspecialedition/mods/52130) alters food and drink to make them give long lasting, passive regeneration buffs. The buffs are balanced to incentivize eating and drinking regularly without being OP.   
 
 #### Cold
-The cold system from [Sunhelm - Survival and Needs](https://www.nexusmods.com/skyrimspecialedition/mods/39414) is used to reward preparation and increase immersion. Other Sunhelm mechanics are disabled.
+The standalone cold system from [The Frozen North](https://www.nexusmods.com/skyrimspecialedition/mods/33068) is used to reward preparation and increase immersion. 
 
 #### Camping 
 [Camping Lite](https://www.nexusmods.com/skyrimspecialedition/mods/2370) is a lightweight mod that provides an option for pitching a tent & lighting a fire for warmth/cooking. 
@@ -135,10 +104,9 @@ ElmoRim does not bring any massive new quest mods to Skyrim. Instead the list im
 In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts for any notable differences. However it always helps to have a plan when starting a new playthrough.
 
  1. Craft a Camping Kit ASAP.
-* 2 x Wolf Pelt
-* 1 x Iron Ingot
+* 2 x Iron Ingot
 * 6 x Leather
-* 6 x Leather Strips
+* 12 x Leather Strips
 * Craft at any forge
 
 2. The manual for crafting Backpacks can be found outside the Drunken Huntsman in Whiterun.  
@@ -163,6 +131,8 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 12. [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329) all puzzle doors. Just activate the keyhole while carrying its matching claw.
 
+13. There are many ways to be a cannibal. [Worship Namira](https://www.nexusmods.com/skyrimspecialedition/mods/54099) to feed on corpses. [Wear their ring](https://www.nexusmods.com/skyrimspecialedition/mods/31612) to unlock the stacking effect of the blessing. Or do both for the ultimate feast.  
+
 # Tweaking the game settings
 
 ## BethINI
@@ -183,7 +153,7 @@ Upscaling quality can make a few frames of difference. *Balanced* is the default
 
 ## LOD
 By default, ElmoRim ships with an LOD based on the *High* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Users looking to increase FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with *medium* or *low* settings.
-> Disable all mods under the *Map*-separator before generating LOD.
+> DyndDOLOD sometimes breaks the map mods. If the map is purple after generating new LODs, reinstall all paper map mods.
 
 ## Grass
  Users who want to completly tank their FPS can generate LODs with distant grass. To generate grass LOD, follow these [instructions](https://dyndolod.info/Help/Grass-LOD). ElmoRim comes with a grass cache already set up. 
@@ -222,26 +192,9 @@ All user setups are different, sometimes certain mods simply don't play nice for
 Everything is tracked using the GitHub [Issue Tracker](https://github.com/ElmoDFGD/ElmoRim/issues). Check this page before reporting any suspected bugs. If the issue in question isn't listed, feel free to register a new one.
 
 ## Roadmap
-ElmoRim development going forward will almost exclusively be about fixing bugs and improving what is already there. The attentative reader will probably have noticed my aversion to new content. The reason for this is simple: Creating an engaging storyline and backing it up with solid voice acting is HARD. These things are professions for a reason.
+ElmoRim is considered feature complete. Any updates will be aimed at fixing bugs, improving gameplay/combat and reducing complexity.
 
-For all my years of modding Skyrim I have only found three mods that deliver a solid narrative and don't give me the heebie-jeebies when listening to their voice acting. 
+* Xavbio's retextures
+* ferrari's script fixes
+* Simplify DAR setup
 
-* [Legacy of the Dragonborn](https://www.nexusmods.com/skyrimspecialedition/mods/11802)
-* [Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461)
-* [The Forgotten City](https://www.nexusmods.com/skyrimspecialedition/mods/1179)
-
- So IF new content were to be added to ElmoRim, it would be these mods. However, LotD is a massive addition and as such will probably never fit into the ElmoRim idea of a compact setup.
-
-Anyway, here are the current plans for ElmoRim:
-
-### Now
-* Bug fixes
-* Difficulty balancing
-
-### Later
-* Animated Armory
-* Parallax 
-
-### Someday, maybe
-* Missives/The notice board
-* Honed Metal
