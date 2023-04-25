@@ -75,7 +75,7 @@ The mod [Incremental Injuries](https://www.nexusmods.com/skyrimspecialedition/mo
 [Apothecary - Food and Drink Addon](https://www.nexusmods.com/skyrimspecialedition/mods/52130) alters food and drink to make them give long lasting, passive regeneration buffs. The buffs are balanced to incentivize eating and drinking regularly without being OP.   
 
 #### Cold
-The cold system from [The Frozen North - Minimalistic Survival Overhaul]https://www.nexusmods.com/skyrimspecialedition/mods/33068) is used to reward preparation and increase immersion. Other TFN mechanics are disabled.
+The cold system from [The Frozen North - Minimalistic Survival Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/33068) is used to reward preparation and increase immersion. Other TFN mechanics are disabled.
 
 #### Camping 
 [Camping Lite](https://www.nexusmods.com/skyrimspecialedition/mods/2370) is a lightweight mod that provides an option for pitching a tent & lighting a fire for warmth/cooking. 
