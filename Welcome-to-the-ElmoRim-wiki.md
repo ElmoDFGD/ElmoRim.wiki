@@ -56,7 +56,7 @@ ElmoRim comes with all the bells and whistles in this department.
 * [One Click Power Attack](https://www.nexusmods.com/skyrimspecialedition/mods/60878) introduces a separate key for performing power attacks, giving the player control over what happens and when. Default key: `MB4`
 * [SCAR - Skyrim Combos AI Revolution](https://www.nexusmods.com/skyrimspecialedition/mods/72014) makes enemies use attacks in the same way that MCO does for the player.
 * [TK Dodge RE](https://www.nexusmods.com/skyrimspecialedition/mods/56956) adds dodging. Default key: `Spacebar`
-* [Valravn - Integrated Combat of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/53869) Adds attacks of opportunity (such as attacking a staggered opponent) and brings a number of balance improvements.
+* [NPC Stat Rescaler](https://www.nexusmods.com/skyrimspecialedition/mods/24254) ensures a high tempo by adjusting NPC health scaling to avoid damage sponges.
 * [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579) Adss the ability to perform a counter attack after blocking a hit, akin to Elden Rings guard counter. Simply press the power attack button after a successful block.
 
 ### ElmoRim Lite Needs
@@ -75,7 +75,7 @@ The mod [Incremental Injuries](https://www.nexusmods.com/skyrimspecialedition/mo
 [Apothecary - Food and Drink Addon](https://www.nexusmods.com/skyrimspecialedition/mods/52130) alters food and drink to make them give long lasting, passive regeneration buffs. The buffs are balanced to incentivize eating and drinking regularly without being OP.   
 
 #### Cold
-The standalone cold system from [The Frozen North](https://www.nexusmods.com/skyrimspecialedition/mods/33068) is used to reward preparation and increase immersion. 
+The cold system from [The Frozen North - Minimalistic Survival Overhaul]https://www.nexusmods.com/skyrimspecialedition/mods/33068) is used to reward preparation and increase immersion. Other TFN mechanics are disabled.
 
 #### Camping 
 [Camping Lite](https://www.nexusmods.com/skyrimspecialedition/mods/2370) is a lightweight mod that provides an option for pitching a tent & lighting a fire for warmth/cooking. 
