@@ -192,9 +192,12 @@ All user setups are different, sometimes certain mods simply don't play nice for
 Everything is tracked using the GitHub [Issue Tracker](https://github.com/ElmoDFGD/ElmoRim/issues). Check this page before reporting any suspected bugs. If the issue in question isn't listed, feel free to register a new one.
 
 ## Roadmap
-ElmoRim is considered feature complete. Any updates will be aimed at fixing bugs, improving gameplay/combat and reducing complexity.
+ElmoRim is considered feature complete. Any updates will be aimed at fixing bugs, improving on existing gameplay/combat mechanics and reducing complexity.
 
 * Xavbio's retextures
-* ferrari's script fixes
+* ferrari's script fixes AIO
 * Simplify DAR setup
+* Azurite weathers & Visibility lighting setup
+* Switch Reliquary of Myth to Vestige
+* Difficulty balancing
 
