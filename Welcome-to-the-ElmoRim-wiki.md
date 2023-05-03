@@ -61,7 +61,7 @@ ElmoRim comes with all the bells and whistles in this department.
 * [SCAR - Skyrim Combos AI Revolution](https://www.nexusmods.com/skyrimspecialedition/mods/72014) makes enemies use attacks in the same way that MCO does for the player.
 * [TK Dodge RE](https://www.nexusmods.com/skyrimspecialedition/mods/56956) adds dodging. Default key: `Spacebar`
 * [NPC Stat Rescaler](https://www.nexusmods.com/skyrimspecialedition/mods/24254) ensures a high tempo by adjusting NPC health scaling to avoid damage sponges.
-* [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579) Adss the ability to perform a counter attack after blocking a hit, akin to Elden Rings guard counter. Simply press the power attack button after a successful block.
+* [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579) Ads the ability to perform a counter attack after blocking a hit, akin to Elden Rings guard counter. Simply press the power attack button after a successful block.
 
 ### ElmoRim Lite Needs
 One goal of ElmoRim is to increase immersion without adding complexity. To this end, ElmoRim comes with a unique setup for survival elements, seamlessly integrated into the general gameplay. 
