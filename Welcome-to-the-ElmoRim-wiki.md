@@ -26,7 +26,11 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 ### ElmoRim Control scheme
 * The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
 
-* Hotkeys 1-5 are dedicated to managing equip sets. 6-8 work the same way as in vanilla. Read more [below](#lamas-tiny-hud).
+* Hotkeys 1-4 are dedicated to cycling weapons/spells/shields/items. 5-8 work the same way as in vanilla. Read more [below](#lamas-tiny-hud).
+
+* By default, SkyUI equipsets are mapped to Num 1-4.
+
+* Num 0 is used to toggle Run/Walk.
 
 * ElmoRim features mods that support playing with a controller, [Custom Gamepad Control Map](https://www.nexusmods.com/skyrimspecialedition/mods/16057) provides a base setup for users to configure.
   
