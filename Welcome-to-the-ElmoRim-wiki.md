@@ -30,7 +30,7 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 
 * ElmoRim features mods that support playing with a controller, [Custom Gamepad Control Map](https://www.nexusmods.com/skyrimspecialedition/mods/16057) provides a base setup for users to configure.
   
- ![Keyboard](https://github.com/ElmoDFGD/ElmoRim/raw/main/media/ElmoRim%20Keyboard.jpg)
+ ![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim%20Keyboard.jpg)
   
 ![Mouse](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim%20Mouse.png)
 
