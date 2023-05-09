@@ -187,7 +187,7 @@ All user setups are different, sometimes certain mods simply don't play nice for
 8. Run a Build command
 9. Sync all plugins via the Sync Plugins plugin
 10. Rinse and repeat until the game crashes. 
-11. Disable half the mods under the separator>Launch>Repeat until the culprit is found.
+11. Disable half of the mods under the separator>Launch>Repeat until the culprit is found.
 12. Switch back to the ElmoRim profile>Disable the problematic mod>Launch.
 13. Repeat steps 7-12 until all problematic mods have been found.  
 
@@ -198,10 +198,11 @@ Everything is tracked using the GitHub [Issue Tracker](https://github.com/ElmoDF
 ## Roadmap
 ElmoRim is considered feature complete. Any updates will be aimed at fixing bugs, improving on existing gameplay/combat mechanics and reducing complexity.
 
-* Xavbio's retextures
-* ferrari's script fixes AIO
+* Xavbio's retextures when AIO is released
+* ferrari's script fixes when AIO is released
 * Simplify DAR setup
 * Azurite weathers & Visibility lighting setup
 * Switch Reliquary of Myth to Vestige
 * Difficulty balancing
+* New armor/weapons
 
