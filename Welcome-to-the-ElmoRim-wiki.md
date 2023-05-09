@@ -32,7 +32,13 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 
 * Num 0 is used to toggle Run/Walk.
 
+* The Wait command can only be triggered inside the Tween menu.
+
 * ElmoRim features mods that support playing with a controller, [Custom Gamepad Control Map](https://www.nexusmods.com/skyrimspecialedition/mods/16057) provides a base setup for users to configure.
+
+>Abbreviations:
+> LTH = Lamas Tiny HUD
+> SOS = Simply Order Squad
   
  ![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim%20Keyboard.jpg)
   
