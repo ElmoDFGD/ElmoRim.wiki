@@ -22,17 +22,20 @@
 ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim should be able to jump right in and start playing after reading about the mods listed below. 
 
 ### ElmoRim Control scheme
-* The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
+The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
 
-  >* Hotkeys 1-5 are dedicated to managing equip sets. F1-F4 + 6-8 allows binding favorites the same way as in vanilla. Read more [below](#lamas-tiny-hud).
+  >* Hotkeys 1-4 are dedicated to managing equip sets. F1-F4 + 5-8 allows binding favorites the same way as in vanilla. Read more [below](#lamas-tiny-hud).
   >* Execute button is defined in the Valhalla Combat MCM.
   >* Target lock is defined in the True Directional Movement MCM.
   >* Power attacks are configured in the One Click Power Attack MCM. Change *ForceRightKey* to the appropriate key. 
   >* Dodge key is configured in the TK Dodge RE.ini. Default key: `Spacebar`.
   >* One feature of Attack - MCO|DXP is that all non-power attacks are now performed via `LMB`. `RMB` is for blocking and casting spells equipped in the left hand.
   >* Actions in Immersive Interactions, such as petting your horse, are triggered by using LCtrl + Activate. Default key: `E`
+  >* By default, SkyUI equipsets are mapped to Num 1-4.
+  >* Num 0 is used to toggle Run/Walk.
+  >* The Wait command can only be triggered inside the Tween menu.
 
-  * ElmoRim features mods that support playing with a controller, [Custom Gamepad Control Map](https://www.nexusmods.com/skyrimspecialedition/mods/16057) provides a base setup for users to configure.
+ElmoRim features mods that support playing with a controller, [Custom Gamepad Control Map](https://www.nexusmods.com/skyrimspecialedition/mods/16057) provides a base setup for users to configure.
 
 
 #### Lamas Tiny Hud
