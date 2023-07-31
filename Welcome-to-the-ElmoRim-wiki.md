@@ -1,12 +1,10 @@
 # Table of Contents
     
-- [The hitchhikers guide to ElmoRim](#the-hitchikers-guide-to-elmorim)
+- [The Hitchhikers Guide to ElmoRim](#the-hitchikers-guide-to-elmorim)
     - [Gameplay](#gameplay)
     - [What I wish I knew when I first played ElmoRim](#what-i-wish-i-knew-when-i-first-played-elmorim)
 - [Tweaking the game settings](#tweaking-the-game-settings)
-    - [BethINI](#bethini)
     - [Resolution](#resolution)
-    - [Upscaling quality](#upscaling-quality)
     - [LOD](#LOD)
     - [Grass](#grass)
 - [Troubleshooting](#troubleshooting)
@@ -26,37 +24,32 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 ### ElmoRim Control scheme
 * The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
 
-* Hotkeys 1-5 are dedicated to managing equip sets. 6-8 work the same way as in vanilla. Read more [below](#lamas-tiny-hud).
+  >* Hotkeys 1-5 are dedicated to managing equip sets. F1-F4 + 6-8 allows binding favorites the same way as in vanilla. Read more [below](#lamas-tiny-hud).
+  >* Execute button is defined in the Valhalla Combat MCM.
+  >* Target lock is defined in the True Directional Movement MCM.
+  >* Power attacks are configured in the One Click Power Attack MCM. Change *ForceRightKey* to the appropriate key. 
+  >* Dodge key is configured in the TK Dodge RE.ini. Default key: `Spacebar`.
+  >* One feature of Attack - MCO|DXP is that all non-power attacks are now performed via `LMB`. `RMB` is for blocking and casting spells equipped in the left hand.
+  >* Actions in Immersive Interactions, such as petting your horse, are triggered by using LCtrl + Activate. Default key: `E`
 
-* ElmoRim features mods that support playing with a controller, [Custom Gamepad Control Map](https://www.nexusmods.com/skyrimspecialedition/mods/16057) provides a base setup for users to configure.
-  
- ![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRimKeyboard1_0_0.png)
-  
-![Mouse](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim%20Mouse.png)
+  * ElmoRim features mods that support playing with a controller, [Custom Gamepad Control Map](https://www.nexusmods.com/skyrimspecialedition/mods/16057) provides a base setup for users to configure.
 
-  >Mouse button layout may differ between systems and need to be reconfigured. This can be done in-game for all actions except power attacks:
-  >
-  >* Execute button is defined in the Valhalla Combat MCM
-  >* Target lock is defined in the True Directional Movement MCM
-  >* Power attacks are configured in the  One Click Power Attack MCM. Change *ForceRightKey* to the appropriate key. 
 
 #### Lamas Tiny Hud
 The combat in ElmoRim is a lot more fast paced than vanilla Skyrim. This means a new system for smoothly switching between sets of weapons/spells/powers on the fly is needed. [Lamas Tiny Hud](https://www.nexusmods.com/skyrimspecialedition/mods/82545) is compact, responsive and easy to configure.
 
  > Read the modpage, experiment in-game and check out [the videos](https://www.nexusmods.com/skyrimspecialedition/mods/82545?tab=videos) provided by the author.
 
- > Pro tip: Support spells such as Oakflesh are excellent candidates for the top slot. This frees up space in the Left/Right slots, allowing for a smoother experience when switching mid-combat.
+ > Pro tip: Support spells such as Oakflesh are excellent candidates for the top slot. This frees up space in the Left/Right slots, allowing for a better experience when switching mid-combat.
 
   ### ElmoRim Combat 
 ElmoRim comes with all the bells and whistles in this department. 
 * [Attack - MCO|DXP](https://www.skyrim-guild.com/mods/attack) creates a smooth flow by adding movement to all attack animations. 
->One feature of Attack - MCO|DXP is that all non-power attacks are now performed via LMB. RMB is for blocking and casting spells equipped in the left hand.
 * [Precision](https://www.nexusmods.com/skyrimspecialedition/mods/72347) provides a sense of impact by fixing hitboxes, adding weapon trails and implementing hitstop animations.
 * [Valhalla Combat](https://www.nexusmods.com/skyrimspecialedition/mods/64741) overhauls Stamina management to encourage a high paced playstyle. It also features an unparallelled timed block function and and a stun/execute system.  
 * [One Click Power Attack](https://www.nexusmods.com/skyrimspecialedition/mods/60878) introduces a separate key for performing power attacks, giving the player control over what happens and when. Default key: `MB4`
 * [SCAR - Skyrim Combos AI Revolution](https://www.nexusmods.com/skyrimspecialedition/mods/72014) makes enemies use attacks in the same way that MCO does for the player.
-* [TK Dodge RE](https://www.nexusmods.com/skyrimspecialedition/mods/56956) adds dodging. Default key: `Spacebar`
-* [NPC Stat Rescaler](https://www.nexusmods.com/skyrimspecialedition/mods/24254) ensures a high tempo by adjusting NPC health scaling to avoid damage sponges.
+* [TK Dodge RE](https://www.nexusmods.com/skyrimspecialedition/mods/56956) adds dodging. 
 * [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579) Adss the ability to perform a counter attack after blocking a hit, akin to Elden Rings guard counter. Simply press the power attack button after a successful block.
 
 ### ElmoRim Lite Needs
@@ -95,9 +88,9 @@ ElmoRim does not bring any massive new quest mods to Skyrim. Instead the list im
 
 - [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) improves the pacing of the game by delaying quest progression until certain conditions are met. The conditions can be tweaked in the MCM.
 
-- [College For Non-Mages](https://www.nexusmods.com/skyrim/mods/40430) tweaks the classroom scene in the quest [First Lessons](https://elderscrolls.fandom.com/wiki/First_Lessons), giving the players the option of progressing the questline without being forced to learn a ward spell.
-> Be careful not to skip any dialogue as it could break the scene.
+- [Skyrim Unbound]
 
+- [JaySerpa]
 ## What I wish I knew when I first played ElmoRim
 ***GET OP EARLY ESSENTIAL BEGINNERS TIPS ONE SHOT GUIDE***
 
@@ -119,8 +112,6 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 6. Quick Light is useful - use it.
 
-7. If the enemy's healthbar is flashing and a metallic sound plays, they can be executed. `Default key: MB3`
-
 8. Vampires assaulting the Dawnguard base should bring a bow.
 
 9. Enemies with a gray stamina bar can easily be staggered while they are blocking.
@@ -131,25 +122,11 @@ In all seriousness, ElmoRim plays pretty close to vanilla and this wiki accounts
 
 12. [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329) all puzzle doors. Just activate the keyhole while carrying its matching claw.
 
-13. There are many ways to be a cannibal. [Worship Namira](https://www.nexusmods.com/skyrimspecialedition/mods/54099) to feed on corpses. [Wear their ring](https://www.nexusmods.com/skyrimspecialedition/mods/31612) to unlock the stacking effect of the blessing. Or do both for the ultimate feast.  
-
 # Tweaking the game settings
-
-## BethINI
-
-To get some more FPS or better visuals, tweak the following values in BethINI.
-
-- `Visuals>Grass Density`: Change to 60 for more FPS or 20 for more dense grass
 
 ## Resolution
 The best AA in Skyrim is higher resolution. If the game runs smoothly at 1080p@60FPS, increasing the resolution is an option. This is done in *SSEDisplayTweaks.ini* in the mod *SSE Display Tweaks - High Performance Configuration*.
 - `Resolution`: Change to 2560x1440
-> ElmoRim doesn't utilize borderless upscaling. As such the monitor's resolution must be set to match the chosen game resolution.
-
-## Upscaling quality 
-Upscaling quality can make a few frames of difference. *Balanced* is the default settings. It can be changed in-game through the Upscaler GUI. Default key: `End`.
-
-- `Upscale type`: Set to performance for more FPS or quality for better resolution.
 
 ## LOD
 By default, ElmoRim ships with an LOD based on the *High* settings profile in DynDOLOD. This is a massive improvement over vanilla LOD, both in terms of visual consistency as well as quality. Users looking to increase FPS can [generate](https://www.youtube.com/watch?v=encZYHEeQrQ) new LODs with *medium* or *low* settings.
@@ -173,7 +150,7 @@ If an error/weird behavior/poor performance is encountered that can't be reprodu
 ## Brute force method
 All user setups are different, sometimes certain mods simply don't play nice for some users. To identify what mods are causing issues, perform the following steps:
 1. Create a new profile in MO2
-2. Disable all mods **EXCEPT unofficial performance optimized textures AKA (UPOT)**
+2. Disable all mods **EXCEPT Skyrim Textures Upscaled - Complete Vanilla Upgrade**
 3. Run a Clear-command via the Root Builder plugin
 ![RootClear](https://github.com/ElmoDFGD/ElmoRim/blob/main/media/RootClear.png?raw=true) 
 4. Empty the MO2 Overwrite folder
@@ -195,6 +172,8 @@ Everything is tracked using the GitHub [Issue Tracker](https://github.com/ElmoDF
 ElmoRim is considered feature complete. Any updates will be aimed at fixing bugs, improving gameplay/combat and reducing complexity.
 
 * Xavbio's retextures
-* ferrari's script fixes
-* Simplify DAR setup
+* Ferrari's script fixes
+* Make the list as lean as possible
+
+
 
