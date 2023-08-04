@@ -26,8 +26,7 @@ The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It 
 
 
 ![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim130Keyboard.png)
-![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/keyboard-layout.jpg)
-![Mouse]()
+![Mouse](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim140%20Mouse.png)
 
   >* Hotkeys 1-4 are dedicated to managing equip sets. F1-F4 + 5-8 allows binding favorites the same way as in vanilla. Read more [below](#lamas-tiny-hud).
   >* Execute button is defined in the Valhalla Combat MCM.
