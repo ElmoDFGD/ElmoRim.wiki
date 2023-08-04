@@ -29,14 +29,11 @@ The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It 
 ![Mouse](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/ElmoRim140%20Mouse.png)
 
   >* Hotkeys 1-4 are dedicated to managing equip sets. F1-F4 + 5-8 allows binding favorites the same way as in vanilla. Read more [below](#lamas-tiny-hud).
-  >* Execute button is defined in the Valhalla Combat MCM.
   >* Target lock is defined in the True Directional Movement MCM.
   >* Power attacks are configured in the One Click Power Attack MCM. Change *ForceRightKey* to the appropriate key. 
   >* Dodge key is configured in the TK Dodge RE.ini. Default key: `Spacebar`.
   >* One feature of Attack - MCO|DXP is that all non-power attacks are now performed via `LMB`. `RMB` is for blocking and casting spells equipped in the left hand.
-  >* Actions in Immersive Interactions, such as petting your horse, are triggered by using LCtrl + Activate. Default key: `E`
-  >* By default, SkyUI equipsets are mapped to Num 1-4.
-  >* Num 0 is used to toggle Run/Walk.
+  >* Actions in Immersive Interactions, such as petting your horse, are triggered by using the [Dynamic Activation Key](https://www.nexusmods.com/skyrimspecialedition/mods/96273) + Activate. Default: `LCtrl + E`
   >* The Wait command can only be triggered inside the Tween menu.
 
 ElmoRim features mods that support playing with a controller, [Custom Gamepad Control Map](https://www.nexusmods.com/skyrimspecialedition/mods/16057) provides a base setup for users to configure.
@@ -82,7 +79,7 @@ The cold system from [The Frozen North - Minimalistic Survival Overhaul](https:/
 
 #### Carry Weight 
 
-ElmoRim limits the player to 150 points of carry capacity. The only way to increase this limit is through perks, gear, standing stones, spells **or** crafting a [Simple Leather Backpack](https://www.nexusmods.com/skyrimspecialedition/mods/42455). Be wary though, while backpacks help fit that final piece of sliced cheese into the players inventory, they also come with a [Backpack Penalty](https://www.nexusmods.com/skyrimspecialedition/mods/57206). This penalty heavily reduces stamina regeneration in combat. *In essence, backpacks are meant to carry loot out of dungeons - not into them.*
+ElmoRim limits the player to 200 points of carry capacity. The only way to increase this limit is through perks, gear, standing stones, spells **or** crafting a [Simple Leather Backpack](https://www.nexusmods.com/skyrimspecialedition/mods/42455). Be wary though, while backpacks help fit that final piece of sliced cheese into the players inventory, they also come with a [Backpack Penalty](https://www.nexusmods.com/skyrimspecialedition/mods/57206). This penalty heavily reduces stamina regeneration in combat. *In essence, backpacks are meant to carry loot out of dungeons - not into them.*
 
 ### Experience
 [Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751) changes how levelling works in Skyrim. Instead of player level being tied to skill level, experience is now earned through completing quests, discovering new locations and killing enemies.
@@ -95,9 +92,9 @@ ElmoRim does not bring any massive new quest mods to Skyrim. Instead the list im
 
 - [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) improves the pacing of the game by delaying quest progression until certain conditions are met. The conditions can be tweaked in the MCM.
 
-- [Skyrim Unbound]
+- [Skyrim Unbound](https://www.nexusmods.com/skyrimspecialedition/mods/27962) is an alternate start mods that allows the player to choose starting gear, spells and location along with many other options.
 
-- [JaySerpa]
+- [JaySerpa](https://www.nexusmods.com/skyrimspecialedition/users/5201727) has built a suite of mods that expand and improve quests that are somewhat lackluster in vanilla. This is done in a light, immersive and unintrusive manner.
 ## What I wish I knew when I first played ElmoRim
 ***GET OP EARLY ESSENTIAL BEGINNERS TIPS ONE SHOT GUIDE***
 
