@@ -35,6 +35,7 @@ The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It 
   >* One feature of Attack - MCO|DXP is that all non-power attacks are now performed via `LMB`. `RMB` is for blocking and casting spells equipped in the left hand.
   >* Actions in Immersive Interactions, such as petting your horse, are triggered by using the [Dynamic Activation Key](https://www.nexusmods.com/skyrimspecialedition/mods/96273) + Activate. Default: `LCtrl + E`
   >* The Wait command can only be triggered inside the Tween menu.
+  >* Disclaimer: Keybinds may differ due to keyboard and mouse layout.
 
 ElmoRim features mods that support playing with a controller, [Custom Gamepad Control Map](https://www.nexusmods.com/skyrimspecialedition/mods/16057) provides a base setup for users to configure.
 
