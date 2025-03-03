@@ -70,7 +70,7 @@ ElmoRim limits the player to 200 points of carry capacity. The only way to incre
 [Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751) changes how levelling works in Skyrim. Instead of player level being tied to skill level, experience is now earned through completing quests, discovering new locations and killing enemies.
 
 ### Simplest Horses
-The best mod for horse management in Skyrim. [Simplest Horses](https://www.nexusmods.com/skyrimspecialedition/mods/54225) gives the player the ability to have the horse follow,wait and stash items with a single button. If the crosshair is aimed at the horse, pressing the button opens the horses inventory. Otherwise it triggers the horse whistle, telling the horse to wait/follow.
+The best mod for horse management in Skyrim. [Simplest Horses](https://www.nexusmods.com/skyrimspecialedition/mods/54225) gives the player the ability to have the horse follow,wait and stash items with a single button. If the crosshair is aimed at the horse, pressing the designated button opens the horses inventory. Otherwise it triggers the horse whistle, telling the horse to wait/follow. Holding pressing and holding teleports the horse to the player. Default key: `V`
 
 ### Quest mods
 ElmoRim does not bring any massive new quest mods to Skyrim. Instead the list improves vanilla quests by enhancing consistency, timing and player choices.
