@@ -19,7 +19,7 @@ ElmoRim is centered around vanilla content. As such, anyone familiar with Skyrim
 ### ElmoRim Control scheme
 The ElmoRim keyboard control scheme might seem a bit unorthodox at a glance. It is inspired by the excellent [Streamlined Skyrim](https://github.com/TerribleBrad/Streamlined-Skyrim/blob/main/README.md) modlist and offers a compact layout. While it certainly can be modified, it is recommended that users give it a try. Much thought has gone into tweaking the controls to allow quick and easy access to all necessary actions.  
 
-![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/main/media/keyboard-layout.svg)
+![Keyboard](https://raw.githubusercontent.com/ElmoDFGD/ElmoRim/refs/heads/main/media/ElmoRim211%20controls.png)
 
   >* Target lock is defined in the True Directional Movement MCM.
   >* Power attacks are configured in the One Click Power Attack MCM. Change *ForceRightKey* to the appropriate key. 
@@ -38,7 +38,7 @@ ElmoRim comes with all the bells and whistles in this department.
 * [One Click Power Attack](https://www.nexusmods.com/skyrimspecialedition/mods/60878) introduces a separate key for performing power attacks, giving the player control over what happens and when. Default key: `MB4`
 * [SCAR - Skyrim Combos AI Revolution](https://www.nexusmods.com/skyrimspecialedition/mods/72014) makes enemies use attacks in the same way that MCO does for the player.
 * [TK Dodge RE](https://www.nexusmods.com/skyrimspecialedition/mods/56956) adds dodging. 
-* [Chocolate Poise](https://www.nexusmods.com/skyrimspecialedition/mods/70478) revamps the stagger system to be more transparent and predictable in its behavior.
+* [Chocolate Poise](https://www.nexusmods.com/skyrimspecialedition/mods/70478) revamps the stagger system to be more transparent and predictable in its behavior. 
 
 ### ElmoRim Lite Needs
 One goal of ElmoRim is to increase immersion without adding complexity. To this end, ElmoRim comes with a unique setup for survival elements, seamlessly integrated into the general gameplay. 
